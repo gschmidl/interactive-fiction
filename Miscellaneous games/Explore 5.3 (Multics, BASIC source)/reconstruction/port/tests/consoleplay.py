@@ -28,7 +28,8 @@ import threading
 import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXE = os.path.join(ROOT, 'explore.exe')
+# what run.bat runs (the explore.exe launcher is gone: Defender flagged it)
+GAME = [os.path.join(ROOT, 'perl', 'bin', 'perl.exe'), os.path.join(ROOT, 'explore.pl')]
 
 k32 = ctypes.WinDLL('kernel32', use_last_error=True)
 
@@ -221,7 +222,7 @@ class Window:
         si.StartupInfo.dwFlags = 0x00000100             # STARTF_USESTDHANDLES
         si.lpAttributeList = ctypes.addressof(self.attrs)
         self.pi = PROCESS_INFORMATION()
-        argv = [EXE, '--var', self.var] + list(args)
+        argv = GAME + ['--var', self.var] + list(args)
         cmd = ctypes.create_unicode_buffer(' '.join('"%s"' % a if ' ' in a else a for a in argv))
         if not k32.CreateProcessW(None, cmd, None, None, False, 0x00080000, None, ROOT,
                                   ctypes.byref(si), ctypes.byref(self.pi)):

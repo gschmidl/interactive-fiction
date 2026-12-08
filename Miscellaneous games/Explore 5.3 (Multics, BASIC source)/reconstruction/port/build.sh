@@ -5,15 +5,16 @@
 #  author's MBasic interpreter and runner (lib/, explore.pl) with the
 #  Windows changes in windows.diff.  This makes what goes around them:
 #
-#    1. explore.exe from src/launcher.c: starts perl/bin/perl.exe on
-#       explore.pl
+#    1. (no launcher exe any more: Windows Defender flagged it as
+#       Behavior:Win32/DefenseEvasion; run.bat starts perl/bin/perl.exe on
+#       explore.pl, and src/launcher.c is kept only for the record)
 #    2. perl/: the part of Strawberry Perl the game uses, measured by
 #       src/mkruntime.pl (run by that Perl)
 #    3. windows.diff: the changed files against ../src_original, and a
 #       check that share/ is still the author's files byte for byte
-#    4. check: a short game through explore.exe, in a scratch folder
+#    4. check: a short game through the bundled perl, in a scratch folder
 #
-#  Needs MinGW-w64 gcc and Strawberry Perl: set SPERL to its perl.exe
+#  Needs Strawberry Perl: set SPERL to its perl.exe
 #  unless the first perl on PATH is a Windows Perl.
 # ======================================================================
 set -e
@@ -30,9 +31,8 @@ rm -rf "$OUT"
 mkdir -p "$OUT"
 
 # 1-2
-gcc -O2 -Wall -municode -s -o "$OUT/explore.exe" src/launcher.c
 "$SPERL" src/mkruntime.pl "$OUT/perl"
-cp "$OUT/explore.exe" .
+rm -f explore.exe
 rm -rf perl
 cp -r "$OUT/perl" perl
 
@@ -63,12 +63,14 @@ done
 
 # 4
 T=$(mktemp -d)
-printf 'in\nlook\nwhat\nsave check\n' | ./explore.exe --var "$T" > "$T/out1.txt"
-printf 'restore check\nscore\nquit\nyes\n' | ./explore.exe --var "$T" > "$T/out2.txt"
+printf 'in\nlook\nwhat\nsave check\n' | env -u PERL5LIB -u PERLLIB -u PERL5OPT \
+    perl/bin/perl.exe explore.pl --var "$T" > "$T/out1.txt"
+printf 'restore check\nscore\nquit\nyes\n' | env -u PERL5LIB -u PERLLIB -u PERL5OPT \
+    perl/bin/perl.exe explore.pl --var "$T" > "$T/out2.txt"
 grep -q 'Version 5.3' "$T/out1.txt" && grep -q 'small wooden' "$T/out1.txt" &&
     grep -q 'Game saved' "$T/out1.txt" && grep -q 'You scored' "$T/out2.txt" || {
     echo "build.sh: the check game did not run through; see $T" >&2
     exit 1
 }
 rm -rf "$T"
-echo "built explore.exe and perl/; start run.bat"
+echo "built perl/; start run.bat"

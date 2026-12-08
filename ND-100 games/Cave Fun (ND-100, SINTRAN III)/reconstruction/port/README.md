@@ -20,7 +20,8 @@ instruction, on an emulated CPU; it reads the game file as it did then.
      >
 
 Type `CAVE` (or `CAVE-FUN`, or the whole name `CAVE-FUN-MJ`) at the first
-question: SINTRAN takes the start of a file name.
+question: SINTRAN takes the start of a file name.  `cavefun -a CAVE` types
+it ahead, and the game starts at once.
 
 ## The game
 
@@ -102,6 +103,7 @@ goes to a file, or to the screen as `TERMINAL`.
 | option | meaning |
 | --- | --- |
 | `-d`, `--data DIR` | the game's files and saved games (default: `data\` next to the program) |
+| `-a`, `--answer TEXT` | type TEXT and Return ahead: the answer to the first question (`-a CAVE`; at most 15 characters) |
 | `--editor` | run the adventure editor instead |
 | `--sintran-files` | SINTRAN's rule for file names (quotes for a new one) |
 | `--raw` | pass the terminal bytes through untranslated (the tests use this) |

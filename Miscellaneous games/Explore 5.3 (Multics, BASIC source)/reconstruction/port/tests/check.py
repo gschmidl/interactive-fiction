@@ -26,19 +26,20 @@ import tempfile
 
 PORT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(os.path.dirname(PORT), 'src_original')
-EXE = os.path.join(PORT, 'explore.exe')
 PERL = os.path.join(PORT, 'perl', 'bin', 'perl.exe')
+# what run.bat runs (the explore.exe launcher is gone: Defender flagged it)
+GAME = [PERL, os.path.join(PORT, 'explore.pl')]
 
 failures = []
 
 
 def run(args, text, var=None):
-    """explore.exe ARGS with TEXT as its input, in a scratch --var folder"""
+    """the game with ARGS and TEXT as its input, in a scratch --var folder"""
     own = var is None
     if own:
         var = tempfile.mkdtemp(prefix='explore-')
     try:
-        p = subprocess.run([EXE, '--var', var] + args, input=text.encode('latin-1'),
+        p = subprocess.run(GAME + ['--var', var] + args, input=text.encode('latin-1'),
                            capture_output=True, timeout=120)
         out = p.stdout.decode('latin-1').replace('\r\n', '\n')
         err = p.stderr.decode('latin-1').replace('\r\n', '\n')

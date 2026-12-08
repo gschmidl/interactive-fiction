@@ -1,6 +1,6 @@
 # Explore 5.3 (Jim Lippard, Multics BASIC, 1980)
 
-**Status: PORTED 2026-09-28 (first pass).** `port\explore.exe` (`port\run.bat`) runs the game's BASIC, unchanged,
+**Status: PORTED 2026-09-28 (first pass).** `port\run.bat` runs the game's BASIC, unchanged,
 on the author's own Multics BASIC interpreter (MBasic, written in Perl), with a Perl of its own. See
 `port\README.md`.
 

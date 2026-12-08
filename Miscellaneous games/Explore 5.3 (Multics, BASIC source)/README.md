@@ -4,14 +4,14 @@
 in Phoenix in 1979-80; version 5.3 of 6 June 1980, as he reconstructed it in 2026 from his printouts.
 You start at a shack in a forest clearing and go down into a cave of 58 rooms to collect treasures,
 deal with a troll, a dragon, a cyclops, a scylla and knife-throwing dwarves, and learn its magic
-words; 500 points makes you a Grand Master Explorer. `explore.exe` runs the original Multics BASIC
+words; 500 points makes you a Grand Master Explorer. `run.bat` runs the original Multics BASIC
 on Lippard's own interpreter, MBasic, with a Perl of its own. The cave is always open; the sorcerer's
 word is "hello". Saved games and the winners' tablet are kept in a `saves` folder beside the
 program.
 
 ## Command line
 
-`explore.exe [options] [game arguments]` (`run.bat` passes its parameters on)
+`run.bat [options] [game arguments]`
 
 | Option | Effect |
 | --- | --- |

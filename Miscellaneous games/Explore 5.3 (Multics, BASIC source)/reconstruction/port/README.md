@@ -1,15 +1,19 @@
 # Explore 5.3 (Multics BASIC) - Windows console port
 
-`explore.exe` runs Explore 5.3, Jim Lippard's 1980 Multics BASIC game, the way its author runs it away from Multics:
+`run.bat` runs Explore 5.3, Jim Lippard's 1980 Multics BASIC game, the way its author runs it away from Multics:
 his BASIC, unchanged, on his Multics BASIC interpreter MBasic, with his runner and his native helpers - here with a
-Perl of its own, so nothing has to be installed. Run `run.bat` and type `help` in the game; `explore.exe --help`
+Perl of its own, so nothing has to be installed. Run `run.bat` and type `help` in the game; `run.bat --help`
 lists the options.
+
+Until 2026-11-14 a small launcher, `explore.exe` (`src\launcher.c`), started the Perl. Windows Defender took it
+for malware (Behavior:Win32/DefenseEvasion, a heuristic on a tiny exe that clears variables and starts another
+program), so it was dropped and `run.bat` starts the Perl itself. The source is kept for the record.
 
 ## The folder
 
 | | |
 |---|---|
-| `explore.exe`, `run.bat` | `src\launcher.c`: starts `perl\bin\perl.exe explore.pl` with the arguments as given, in the same console, waits, and returns its exit code. It clears PERL5LIB and the other Perl variables, so an installed Perl cannot lend it modules. |
+| `run.bat` | starts `perl\bin\perl.exe explore.pl` with the arguments as given, in the same console. It clears PERL5LIB and the other Perl variables, so an installed Perl cannot lend it modules. |
 | `explore.pl` | the author's runner (`perl\explore` in his Perl distribution 1.2), with the Windows changes |
 | `lib\` | the author's MBasic 1.2 (lexer, parser, executor, files, ...) and `Explore\Builtins.pm`: the helpers that were PL/I on Multics, and stand-ins for the Multics commands the game calls |
 | `share\` | the game: `explore.basic`, the ten `exp_*_.basic` helpers, `explore.data`, `explore.help`, `hours.data`, `winners.data` - the author's files byte for byte (`build.sh` checks) |
@@ -90,19 +94,19 @@ None touches the game's BASIC.
 
 ## Building
 
-`build.sh` (or `build.bat`) needs MinGW-w64 gcc and Strawberry Perl; set `SPERL` to its `perl.exe` unless it is the
+`build.sh` (or `build.bat`) needs Strawberry Perl; set `SPERL` to its `perl.exe` unless it is the
 first `perl` on PATH (Git Bash's own Perl is not a Windows Perl). It
 
-1. compiles `src\launcher.c` into `explore.exe`;
+1. (no longer compiles a launcher; see above);
 2. runs `src\mkruntime.pl` on that Perl to make `perl\`. The list of files is measured: the game is played twice
    under the Perl (`src\deps.pl` records every module and DLL it loads), through most commands to a SAVE and from
    the RESTORE to QUIT;
 3. checks that `share\` is the author's files and writes `windows.diff`;
-4. plays a short game through `explore.exe`, SAVE to RESTORE, in a scratch folder.
+4. plays a short game through the bundled Perl, SAVE to RESTORE, in a scratch folder.
 
 ## Tests
 
-- `tests\check.py`: 24 sessions through `explore.exe` - the options and control arguments, SAVE and RESTORE,
+- `tests\check.py`: 24 sessions through the bundled Perl - the options and control arguments, SAVE and RESTORE,
   abbrevs (with `-ab`), the sorcerer changing the hours and the magic word, the shell escape, `send`,
   `start_up.explore`, the read-only fallback and the end of input. Then games played by `tests\drive.pl` with a
   fixed seed and clock, each twice: on the port's Perl with `lib\`, and in WSL on Linux Perl 5.36 with the author's
@@ -116,7 +120,7 @@ first `perl` on PATH (Git Bash's own Perl is not a Windows Perl). It
 - The author's own tests pass on Windows against `lib\`, run with the full Strawberry Perl: MBasic's 242 but one,
   which wants the Unix mode bits 0664 on a new file (Windows gives 0666), with `symlink` made a copy (Perl 5.32 on
   Windows has none); Explore's `08_builtins`, `09_game` and `10_abbrev`. `11_args` needs `fork`; `check.py` covers
-  the arguments through `explore.exe` instead.
+  the arguments instead.
 
 ## Licences
 

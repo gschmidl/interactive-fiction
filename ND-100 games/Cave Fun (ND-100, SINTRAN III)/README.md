@@ -16,6 +16,7 @@ the port's fixes to the interpreter and to two rules of the game are built in.
 | Option | Effect |
 | --- | --- |
 | `-d DIR`, `--data DIR` | the game's files and saved games (default: `data` beside the program) |
+| `-a TEXT`, `--answer TEXT` | type TEXT and Return ahead of the program: the answer to the first question (`-a CAVE` starts the game at once) |
 | `--editor` | run Johansson's adventure editor instead of the game |
 | `--sintran-files` | SINTRAN's rule for file names: a new file named in quotes, an old one without (the port takes either) |
 | `--ascii` | show the 7-bit national characters as `[ \ ] { \| }` (default) |
@@ -35,4 +36,4 @@ the port's fixes to the interpreter and to two rules of the game are built in.
 
 ## Recommended start
 
-`cavefun.exe`, then `CAVE` at the first question.
+`cavefun.exe -a CAVE` (or `cavefun.exe`, then `CAVE` at the first question).

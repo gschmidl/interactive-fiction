@@ -266,6 +266,8 @@ static void usage(FILE *o)
             "      --sintran-files  a new file must be named in quotes, an old one without,\n"
             "                       as SINTRAN III wanted (the port takes either)\n");
     fprintf(o,
+        "  -a, --answer TEXT    type TEXT and Return ahead of the program: the answer\n"
+        "                       to its first question\n"
         "      --prog FILE      run another :PROG image instead\n"
         "  -v, --verbose        log monitor calls on standard error\n"
         "  -T, --trace          trace every instruction on standard error\n"
@@ -845,6 +847,7 @@ int main(int argc, char **argv)
     static char image[1500], path[1500], image_dir[1500];
     int raw = 0, charset = game->charset, trace = 0, played = 0, i, rc = 0, lr;
     int unlimited = 0, new_map = 0, editor = 0, strict_files = 0, no_rubout = 0;
+    const char *answer = NULL;  /* -a: a line typed ahead, the first question's answer */
     uint16_t start = 0;
 
     sintran_init();
@@ -896,6 +899,8 @@ int main(int argc, char **argv)
         else if (!strcmp(a, "--debug")) snt.debug_hook = debug_command;
         else if (!strcmp(a, "-v") || !strcmp(a, "--verbose")) snt.verbose = 1;
         else if (!strcmp(a, "-T") || !strcmp(a, "--trace")) trace = 1;
+        else if ((!strcmp(a, "-a") || !strcmp(a, "--answer")) && i + 1 < argc) answer = argv[++i];
+        else if (!strncmp(a, "--answer=", 9)) answer = a + 9;
         else if (a[0] == '-' && a[1]) {
             fprintf(stderr, "%s: unknown option %s (try --help)\n", game->exe, a);
             return 2;
@@ -997,6 +1002,19 @@ int main(int argc, char **argv)
     if (unlimited && game->map_file) {
         snt.typeahead[0] = 0177;
         snt.typeahead_len = 1;
+    }
+    if (answer) {
+        /* typed ahead with Return, as if struck before the program asked */
+        size_t len = strlen(answer);
+        if (snt.typeahead_len + len + 1 > sizeof snt.typeahead) {
+            fprintf(stderr, "%s: the answer is too long (at most %d characters)\n", game->exe,
+                    (int)(sizeof snt.typeahead - 1 - snt.typeahead_len));
+            return 2;
+        }
+        for (; *answer; answer++)   /* in capital-letter mode, echoed as capitals too */
+            snt.typeahead[snt.typeahead_len++] = game->capitals == 1 && *answer >= 'a' && *answer <= 'z'
+                                                 ? (char)(*answer - 040) : *answer;
+        snt.typeahead[snt.typeahead_len++] = '\r';
     }
     if (unlimited && game->unlimited) {
         apply_fix(cpu.mem, game->unlimited, 1);
