@@ -83,17 +83,17 @@ wants.
 - [docs/COMMANDS.txt](docs/COMMANDS.txt) — the verbs, and which are original
 - [docs/MAP.txt](docs/MAP.txt) — the valley
 - [docs/RECONSTRUCTION.md](docs/RECONSTRUCTION.md) — provenance
-- [data/riddles.txt](data/riddles.txt), [data/barexam.txt](data/barexam.txt) —
-  the two reconstructed 36-item tables, in plain text
+
+The riddles of the Riddle Room and the questions of the Bar Exam do not
+survive. Where one would be shown, the game says so and the check passes.
 
 ## Layout
 
 ```
 port/
-  src/       amazon.h  main.c  game.c  world.c  parse.c  riddles.c  share.c
-  data/      riddles.txt  barexam.txt        (plain-text copies)
+  src/       amazon.h  main.c  game.c  world.c  parse.c  share.c
   docs/      RECONSTRUCTION.md  COMMANDS.txt  MAP.txt
   bin/       amazon.exe  amazon.wld          (the world file appears on first run)
 ../src_original/   the tape files this was built from, untouched
-../work/           the tape decoder and the data-file generator
+../work/           the tape decoder
 ```

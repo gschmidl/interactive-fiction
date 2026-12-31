@@ -41,7 +41,7 @@ Doing things
   OPEN / CLOSE <thing>      the desk, the drawers, the boxes
   UNLOCK <thing>            needs the right key set
   SAY <word>                some words do things
-  ANSWER <word>             answer a riddle or a Bar Exam question
+  ANSWER <word>             does nothing: no questions survive
   PUT <thing>               put it down
   EAT / DRINK <thing>       the cake and the urn are both marked
   ATTACK / KILL <creature>
@@ -55,9 +55,9 @@ Doing things
 
 Trade and law
   BUY <thing>               in the Equipment Shop; costs points
-  ORDER                     order a drink, and take the Bar Exam
+  ORDER                     order a drink, and pass the Bar Exam
   DELIVER / RETURN <thing>  hand a thing back for its reward
-  STUDY                     read the Law Book properly, before the exam
+  STUDY                     read the Law Book properly
   PLEAD                     in the Jail, to be taken to court;
                             in the Court Room, to be tried
   HINT                      the Frog, the witch and the Lone Ranger all

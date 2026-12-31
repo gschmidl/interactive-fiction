@@ -299,11 +299,11 @@ typedef struct {
     int   ptime;                         /* TIME   19582 */
     int   deaths;                        /* DEATHS 2     */
     int   score;
-    int   riddle;                        /* RIDDLE index, -1 if none */
+    int   riddle;                        /* RIDDLE index, unused     */
     int   ridans;                        /* RIDANS flag              */
-    int   barq;                          /* current Bar Exam question */
-    int   barright;                      /* questions answered right  */
-    int   barasked;
+    int   barq;                          /* unused, and the next two:  */
+    int   barright;                      /* kept so that old valley    */
+    int   barasked;                      /* files still load           */
     int   nightfall;                     /* turns left after the Shadow */
     int   banned_until;
     int   figureturns;                   /* "you better put him down"   */
@@ -365,12 +365,6 @@ void        world_reset(World *w);
 int         obj_by_word(const char *word);
 const char *obj_name(int o);
 int         room_by_word(const char *word);
-
-/* riddles.c -- see the banner in that file: reconstructed content */
-extern const char *riddle_text[36];
-extern const char *riddle_answer[36];
-extern const char *bar_question[36];
-extern const char *bar_answer[36];
 
 /* share.c */
 int    world_open(const char *path, int solo);

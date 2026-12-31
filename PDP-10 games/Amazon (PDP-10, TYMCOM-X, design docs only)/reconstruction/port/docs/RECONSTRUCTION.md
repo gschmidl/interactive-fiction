@@ -131,8 +131,9 @@ the document directly ("Allergic to water", "must have GOOD-MARK to pass",
 ```
 
 Entry picks a riddle at random and clears the answered flag; `READ` displays
-it; `ANSWER` compares your word against the riddle's code. All three are
-implemented as written. *(One discrepancy: the action says `INCREMENT
+it; `ANSWER` compares your word against the riddle's code. With no riddles
+surviving (section 3.1), only the flag is left: `READ` says so and sets it.
+*(One discrepancy: the action says `INCREMENT
 LOCATION(CRETIN)` — move the player to the next room number — while `ROOMS`
 says you leave "the way you came in". I followed `ROOMS`, because incrementing
 the room number would drop you somewhere arbitrary. The literal action table
@@ -147,7 +148,7 @@ exactly, and `WHO` follows its `User # n is [name]` format.
 
 ## 3. Written for this port
 
-### 3.1 The 36 riddles and the 36 Bar Exam questions
+### 3.1 The 36 riddles and the 36 Bar Exam questions: not replaced
 
 Their *count* is documented and nothing else is:
 
@@ -156,16 +157,11 @@ Their *count* is documented and nothing else is:
 - `ROOMS` room 10: "....*The bartender asks you a question. (There are 36
   different questions)"
 
-`RIDTXT` and `RIDCOD` were never written to any file that survives. The 72
-items in `src/riddles.c` are new writing. They are drawn only from AMAZON's
-own material — every riddle answer and every exam answer is a room, object or
-creature named in `ROOMS` or `OBJECT.TYP` — and nothing is taken from any
-other game. `data/riddles.txt` and `data/barexam.txt` hold the same text in
-plain form so they can be swapped out if the originals ever turn up.
-
-The Bar Exam is a law exam because `OBJECT.TYP` says it is: *"Bar Exam Diploma
-- Qualifies person as lawyer, must answer questions to recieve"* and *"Bar and
-Grill - Place to take bar exam, etc. Lawyers & policemen"*.
+`RIDTXT` and `RIDCOD` were never written to any file that survives. Where a
+riddle or a question would be shown, the game prints *"[Data for the questions
+does not survive, so the check passes automatically.]"* and carries on as for a
+right answer. `READ` in the Riddle Room opens the way back; `ORDER` in the Bar
+Room passes the Bar Exam.
 
 ### 3.2 The map
 
@@ -203,8 +199,7 @@ unplayable. (`WHO` and `TELL` are at least `PRTEST.SAI`'s commands.)
 
 `OBJECT.TYP` never gives a price, weight, hit point total or reward. All of
 them are mine: shop prices, carrying capacity, hit dice, damage, reward
-values, the Shadow's nightfall countdown, the Grue's odds, the five-in-a-row
-pass mark on the Bar Exam.
+values, the Shadow's nightfall countdown, the Grue's odds.
 
 The starting attribute roll is mine too. `AMAZON.TXT`'s worked example shows
 `STRENGTH 100, INTELLIGENCE 47, WISDOM 14 …`, but that is the earlier text

@@ -198,7 +198,7 @@ static void describe_room(int brief)
     /* the "...." conditional lines belonging to this room */
     switch (P->loc) {
     case R_RIDDLE:
-        if (P->riddle >= 0 && !P->ridans)
+        if (!P->ridans)
             sayl("....There are 36 different riddles.  READ the writing.");
         break;
     case R_JAIL:
@@ -345,8 +345,8 @@ static void room_entry(int room)
 {
     switch (room) {
     case R_RIDDLE:
-        /*  (ENTRY (SET (RIDDLE RAND(RIDLEN))) (SET (RIDANS FALSE))) */
-        P->riddle = rnd(36);
+        /*  (ENTRY (SET (RIDDLE RAND(RIDLEN))) (SET (RIDANS FALSE)))
+         *  There is no riddle to pick; see riddle_pass().            */
         P->ridans = 0;
         break;
 
@@ -530,7 +530,25 @@ static int try_drop(const char *word, int strength)
 
 /* ================================================================ *
  *  The Riddle Room, the Bar Exam and the law
+ *
+ *  Neither the riddles nor the Bar Exam questions survive, so where one
+ *  would be shown the game says so and carries on as for a right answer.
  * ================================================================ */
+#define NO_DATA \
+    "[Data for the questions does not survive, so the check passes automatically.]"
+
+static void riddle_pass(void)
+{
+    say(CRLF);
+    sayl(NO_DATA);
+    if (P->ridans) return;
+    P->ridans = 1;
+    P->score += 15;
+    sayl("");
+    sayl("The markings on the walls rearrange themselves, and the way");
+    sayl("you came in is a way once more.");
+}
+
 static void do_read(const char *word)
 {
     int o;
@@ -539,11 +557,7 @@ static void do_read(const char *word)
                                || !strcmp(word, "MARKINGS")
                                || !strcmp(word, "WALLS"))) {
         /*  AMAZON.TXT: (READ (DISPLAY RIDTXT(RIDDLE))) */
-        if (P->riddle < 0) P->riddle = rnd(36);
-        say(CRLF);
-        printf("%s" CRLF, riddle_text[P->riddle]);
-        sayl("");
-        sayl("(ANSWER <word> when you have it.)");
+        riddle_pass();
         return;
     }
     if (!word[0]) { sayl("Read what?"); return; }
@@ -613,8 +627,7 @@ static void do_read(const char *word)
         sayl("The Law Book of the Amazon River Valley.  It \"Belongs to Lawyer");
         sayl("& Police\" and is \"necessary to get out of Jail\".  It covers the");
         sayl("Policeman, the Lawyer, the Judge, the Court Room and the");
-        sayl("Execution Chamber, and it is what the Bar Exam is set from.");
-        sayl("STUDY it before you take the exam.");
+        sayl("Execution Chamber.");
         return;
     }
     if (objdef[o].note && objdef[o].note[0]) {
@@ -624,58 +637,15 @@ static void do_read(const char *word)
     printf("There is nothing written on %s." CRLF, word);
 }
 
-static void do_answer(const char *word)
+static void do_answer(void)
 {
-    if (P->loc == R_RIDDLE) {
-        if (P->riddle < 0) { sayl("You have not READ the writing yet."); return; }
-        /*  (ANSWER (EQUAL (RIDCOD(RIDDLE) INTEXT)
-         *                 (INCREMENT LOCATION(CRETIN)))) */
-        if (!strcmp(word, riddle_answer[P->riddle])) {
-            P->ridans = 1;
-            P->score += 15;
-            sayl("");
-            sayl("The markings on the walls rearrange themselves, and the way");
-            sayl("you came in is a way once more.");
-        } else {
-            sayl("That is not the answer.  The markings do not move.");
-        }
-        return;
-    }
-    if (P->loc == R_BAR && P->barasked) {
-        int q = P->barq;
-        if (!strcmp(word, bar_answer[q])) {
-            P->barright++;
-            P->barasked = 0;
-            printf("The bartender nods.  (%d of 5 correct.)" CRLF, P->barright);
-            if (P->barright >= 5) {
-                char m[MSGLEN];
-                P->flags |= PF_LAWYER;
-                P->score += 100;
-                sayl("....*The bartender exclaims \"Congratulations, You have just passed your Bar Exam\"");
-                sayl("and he walks over to the sign and adds your name to the list of Examiners.");
-                if (W->nexaminers < MAXPLAYERS) {
-                    strncpy(W->examiners[W->nexaminers], P->name, NAMELEN - 1);
-                    W->examiners[W->nexaminers][NAMELEN - 1] = 0;
-                    W->nexaminers++;
-                }
-                W->it[O_DIPLOMA].carrier = (short)ME;
-                W->it[O_DIPLOMA].loc = 0;
-                sprintf(m, "%s has passed the Bar Exam.", P->name);
-                broadcast(m, ME);
-            }
-        } else {
-            P->barasked = 0;
-            P->barright = 0;
-            sayl("....*The bartender grabs you by the collar & throws you out into the night.");
-            enter_room(R_SHOP);
-        }
-        return;
-    }
     sayl("There is no question before you.");
 }
 
 static void bar_ask(void)
 {
+    char m[MSGLEN];
+
     if (W->it[C_TROLL].state & IS_DEAD) {
         sayl("....*The bartender is nowhere to be seen.");
         return;
@@ -684,15 +654,25 @@ static void bar_ask(void)
         sayl("The bartender points at the sign.  Your name is already on it.");
         return;
     }
-    P->barq = rnd(36);
-    P->barasked = 1;
     sayl("....*The bartender brings you your drink.");
     sayl("....*The bartender asks you a question.  (There are 36 different questions)");
     sayl("");
-    printf("%s" CRLF, bar_question[P->barq]);
+    sayl(NO_DATA);
     sayl("");
-    sayl("(ANSWER <word>.  Five right in a row and you are an Examiner;");
-    sayl(" one wrong and you are out in the night.)");
+
+    P->flags |= PF_LAWYER;
+    P->score += 100;
+    sayl("....*The bartender exclaims \"Congratulations, You have just passed your Bar Exam\"");
+    sayl("and he walks over to the sign and adds your name to the list of Examiners.");
+    if (W->nexaminers < MAXPLAYERS) {
+        strncpy(W->examiners[W->nexaminers], P->name, NAMELEN - 1);
+        W->examiners[W->nexaminers][NAMELEN - 1] = 0;
+        W->nexaminers++;
+    }
+    W->it[O_DIPLOMA].carrier = (short)ME;
+    W->it[O_DIPLOMA].loc = 0;
+    sprintf(m, "%s has passed the Bar Exam.", P->name);
+    broadcast(m, ME);
 }
 
 static void arrest(const char *why)
@@ -1238,11 +1218,6 @@ static void do_hint(void)
     /*  "Frog - Has answers to riddles, gives hints"
      *  "Witch - Good, Generous, Helpful * Gives hints"
      *  "Lone Ranger - Gives hints"                                    */
-    if (obj_here(C_FROG) && P->loc == R_RIDDLE && P->riddle >= 0) {
-        printf("The Frog blinks and says: \"%c...\"" CRLF,
-               riddle_answer[P->riddle][0]);
-        return;
-    }
     if (obj_here(C_LONERANGER)) {
         sayl("The Lone Ranger: \"I am looking for a white stallion.  It is");
         sayl("tied up in a cave shaped like a head.  Tonto wants his pony.\"");
@@ -1310,9 +1285,11 @@ static void do_source(void)
     sayl("   AMAZOT.SAI  08-Jan-81  the parser test (and AMAZOT.SAV, its");
     sayl("                          compiled form -- NOT a compiled game)");
     sayl("");
-    sayl("What does NOT survive, and was written for this port:");
+    sayl("What does NOT survive:");
     sayl("   the 36 riddles and the 36 Bar Exam questions (their COUNT is");
-    sayl("      documented, their text never was);");
+    sayl("      documented, their text never was), so both checks pass.");
+    sayl("");
+    sayl("What was written for this port:");
     sayl("   which room connects to which -- no surviving file says;");
     sayl("   every verb outside CMDLIB's three classes;");
     sayl("   all numeric values: prices, weights, rewards, hit points.");
@@ -1603,9 +1580,7 @@ static void dispatch(void)
                 break;
             case V_STUDY:
                 if (carrying(O_LAWBOOK)) {
-                    sayl("You study the Law Book.  The examination is on the law");
-                    sayl("and the lore of the valley: who arrests, who defends,");
-                    sayl("who judges, and who owns what.");
+                    sayl("You study the Law Book.");
                     a_put(&P->at[AT_PRM], AT_WIS,
                           ATTR(P, AT_PRM, AT_WIS) < 31
                           ? ATTR(P, AT_PRM, AT_WIS) + 1 : 31);
@@ -1625,7 +1600,7 @@ static void dispatch(void)
                 getcmd(&CL, noun, &more);
                 switch (strength) {
                 case V_READ:    do_read(noun); break;
-                case V_ANSWER:  if (noun[0]) do_answer(noun); else sayl("Answer what?"); break;
+                case V_ANSWER:  if (noun[0]) do_answer(); else sayl("Answer what?"); break;
                 case V_SAY:     if (noun[0]) do_say(noun); else sayl("Say what?"); break;
                 case V_OPEN:    if (noun[0]) do_open(noun); else sayl("Open what?"); break;
                 case V_UNLOCK:  if (noun[0]) do_unlock(noun); else sayl("Unlock what?"); break;
