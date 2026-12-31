@@ -16,7 +16,7 @@ was rebuilt in TypeScript from logged play; the log, map and walkthrough are in
 | Shift+F3 | SHIFT-DATA | draw the page again |
 | F2 | LAB | your health |
 | Shift+F2 | SHIFT-LAB | the trophy case |
-| F6 | HELP | the help pages from the title page; the keys, in a game |
+| F6 | HELP | the help pages from the title page; the keys and a note on this version, in a game |
 | Shift+F6 | SHIFT-HELP | quit, in a game (it asks first); restore the saved game, from the title and score page |
 
 The buttons under the screen do the same.

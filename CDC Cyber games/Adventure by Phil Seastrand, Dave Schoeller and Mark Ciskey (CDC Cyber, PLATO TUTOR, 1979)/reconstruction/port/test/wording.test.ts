@@ -198,6 +198,18 @@ test("HELP in a game lists the keys, as the typed word does", () => {
   assert.equal(t.said, "");
 });
 
+test("HELP in a game says what this version is, but not in the original", () => {
+  const help = (fixes: boolean) => {
+    const t = new Table({ fixes });
+    t.game.key("HELP");
+    return t.shown;
+  };
+  const words = (page: string) => page.replace(/\s+/g, " ");
+  assert.match(words(help(true)), /The original source is lost; .* Add \?original to the address .* appears unreachable\. Press NEXT/);
+  assert.doesNotMatch(help(false), /reconstruction|\?original/);
+  assert.match(words(help(false)), /trophy case Press NEXT/);
+});
+
 test("SHIFT-HELP asks, and a second one leads to the score, as after \"quit\"", () => {
   // In 39 of 40 logged cases the score page came up after the question, never the title page.
   for (const ask of [(t: Table) => t.game.key("SHIFT-HELP"), (t: Table) => { t.do("quit"); }]) {

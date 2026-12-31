@@ -79,11 +79,10 @@ export function start(data: Data): void {
       button.disabled = !live.includes(key);
       if (key === "SHIFT-HELP") button.textContent = game.mode === "play" ? "SHIFT-HELP: quit" : "SHIFT-HELP: restore";
     }
-    // Only the title page has a text beside it. Whoever plays the original learns there that it has no known ending.
-    const title = game.mode === "title";
-    (document.getElementById("about") as HTMLElement).hidden = original || !title;
-    (document.getElementById("warning") as HTMLElement).hidden = !original || !title;
-    document.body.classList.toggle("warned", original && title); // leaves room for the warning
+    // Whoever plays the original learns on the title page that it has no known ending.
+    const warn = original && game.mode === "title";
+    (document.getElementById("warning") as HTMLElement).hidden = !warn;
+    document.body.classList.toggle("warned", warn); // leaves room for the warning
   };
 
   const press = (key: Key) => {

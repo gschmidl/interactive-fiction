@@ -1995,6 +1995,18 @@ class Game {
       "SHIFT/LAB  for list of items in trophy case",
     ];
     const lines = rows.map((text, i) => ({ row: 9 + 2 * i, col: 9, text }));
+    // Ours: what this version is. The original's own page ends with the keys.
+    const note = [
+      "Adventure, PLATO lesson by Phil Seastrand, Dave",
+      "Schoeller and Mark Ciskey (1979). The original",
+      "source is lost; this reconstruction is based on play",
+      "logs of the version retyped by Phil Seastrand. Add",
+      "?original to the address to keep the original's bugs",
+      "and to leave out the ending, which was added for",
+      "this reconstruction; the original ending appears",
+      "unreachable.",
+    ];
+    if (this.ending) lines.push(...note.map((text, i) => ({ row: 19 + i, col: 9, text })));
     lines.push({ row: 31, col: 26, text: "Press NEXT" });
     return lines;
   }
@@ -2177,11 +2189,10 @@ function start(data      )       {
       button.disabled = !live.includes(key);
       if (key === "SHIFT-HELP") button.textContent = game.mode === "play" ? "SHIFT-HELP: quit" : "SHIFT-HELP: restore";
     }
-    // Only the title page has a text beside it. Whoever plays the original learns there that it has no known ending.
-    const title = game.mode === "title";
-    (document.getElementById("about")               ).hidden = original || !title;
-    (document.getElementById("warning")               ).hidden = !original || !title;
-    document.body.classList.toggle("warned", original && title); // leaves room for the warning
+    // Whoever plays the original learns on the title page that it has no known ending.
+    const warn = original && game.mode === "title";
+    (document.getElementById("warning")               ).hidden = !warn;
+    document.body.classList.toggle("warned", warn); // leaves room for the warning
   };
 
   const press = (key     ) => {
