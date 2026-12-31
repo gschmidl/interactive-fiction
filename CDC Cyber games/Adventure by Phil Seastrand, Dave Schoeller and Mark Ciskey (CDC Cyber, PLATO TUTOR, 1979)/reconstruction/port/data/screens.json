@@ -1,0 +1,1571 @@
+{
+ "rooms": {
+  "\"L\" shaped room": {
+   "dug": [
+    "       You are in an \"L\" shaped room with branches east and",
+    "       north.  The dirt in the east wall is somewhat loose.",
+    "       There is an exit north and a sloping passage east."
+   ],
+   "default": [
+    "       You are in an \"L\" shaped room with branches east and",
+    "       north.  The dirt in the east wall is somewhat loose.",
+    "       The only exits seems to be to the north."
+   ]
+  },
+  "25 foot n/s canyon": {
+   "default": [
+    "       You are in a north/south canyon about 25 feet",
+    "       across.  The floor is covered by a white mist",
+    "       seeping in from the north.  The walls extend upward",
+    "       for well over 100 feet.  Suspended from some unseen",
+    "       point far above you, an enormous two-sided mirror",
+    "       is hanging parallel to and midway between the canyon",
+    "       walls (the mirror is obviously provided for the use",
+    "       of the dwarves, whom as you know, are extremely",
+    "       vain).  A small window can be seen in either wall,",
+    "       some fifty feet up."
+   ]
+  },
+  "Above dome": {
+   "default": [
+    "       You are at the periphery of a large dome, which",
+    "       forms the ceiling of another room below.  Protecting",
+    "       you from a precipitous drop is a wooden railing",
+    "       which circles the dome."
+   ],
+   "roped": [
+    "       You are at the periphery of a large dome, which",
+    "       forms the ceiling of another room below.  Protecting",
+    "       you from a precipitous drop is a wooden railing",
+    "       which circles the dome.  Hanging down from the railing",
+    "       is a role which ends about 10 feet from the floor."
+   ]
+  },
+  "Alcove": {
+   "default": [
+    "       You are in an alcove.  A small passage seems to widen",
+    "       after a short distance and go up.  An extremely tight",
+    "       tunnel leads east.  It looks like a very tight squeeze.",
+    "       An eerie light can be seen at the other end."
+   ]
+  },
+  "Alike maze": {
+   "default": [
+    "       You are in a series of twisty tiny passages that",
+    "       all look alike."
+   ]
+  },
+  "Altar": {
+   "default": [
+    "       You are standing in front of an altar.  There is an",
+    "       ancient book sitting on the altar open to page 361.",
+    "       The singing heard before is louder here.  Each time",
+    "       you approach the book, the singing increases to the",
+    "       point that your head feels like it will crack.  You",
+    "       can't get close enough to read the words on the",
+    "       page.  Your only exit is to the east."
+   ]
+  },
+  "Animal room": {
+   "default": [
+    "       There are bones of many animals here but all are",
+    "       partially buried in the dirt.  There was probably an",
+    "       ancient watering hole.  Exits lead to the west and",
+    "       south."
+   ]
+  },
+  "Anteroom": {
+   "default": [
+    "       You are in an anteroom leading to a large passage to",
+    "       the east.  A small passage goes west.  The remnents",
+    "       of recent diggings are evident.  A sign in midair",
+    "       here says \"Cave under construction beyond this point.",
+    "       Proceed at your own risk.\""
+   ]
+  },
+  "Armory": {
+   "default": [
+    "       There are rusted items in the walls all around the",
+    "       room. Heavy lead objects lie immoveable in the dirt.",
+    "       The room smells of old gunpowder.  There is an exit",
+    "       to the east."
+   ]
+  },
+  "Aura room": {
+   "default": [
+    "       The room is filled with an aura of light of unknown",
+    "       origin.  A door is in the east wall and there is a",
+    "       hole in the west."
+   ]
+  },
+  "Bag room": {
+   "default": [
+    "       This is a large room.  All the walls but the north",
+    "       are made of solid granite.  A number of discared",
+    "       bags, which crumble at your touch, are scattered",
+    "       about on the floor.  It would seem that your only",
+    "       exit is a newly created passage to the north."
+   ]
+  },
+  "Bat room": {
+   "default": [
+    "       There are many furry creatures flying around in this",
+    "       room.  Piles of a smelly substance is all over the",
+    "       floor.  There are exits in the north and west walls."
+   ]
+  },
+  "Bottom of shaft": {
+   "default": [
+    "       You are in a small square room which is at the",
+    "       bottom of a long shaft.  Passages lead north",
+    "       and south from here."
+   ]
+  },
+  "Breath-taking view": {
+   "default": [
+    "       You are on the edge of a breath-taking view.  Far",
+    "       below you in an active volcano, from which great",
+    "       gouts of molten lava come surging out, cascading",
+    "       back down into the depths.  The glowing rock fills",
+    "       the farthest reaches of the cavern with blood-red",
+    "       glare, giving everything an errie, macabre",
+    "       appearance.  The air is filled with flickering",
+    "       sparks of ash and a heavy smell of brimestone.  The",
+    "       walls are hot to the touch, and the thundering of",
+    "       the volcano drowns out all other sounds.  A dark,",
+    "       foreboding passage exits to the south."
+   ]
+  },
+  "Brick hall": {
+   "default": [
+    "       You are in a hallway of brick which runs east to",
+    "       west."
+   ]
+  },
+  "Brink of pit": {
+   "default": [
+    "       You are on the brink of a thirty foot pit with a",
+    "       massive orange column down one wall.  You could",
+    "       climb down here, but it is very unlikely that would",
+    "       be able to climb back up.  The maze continues at",
+    "       this level."
+   ]
+  },
+  "Broken timbers": {
+   "default": [
+    "       You are in a long and narrow passage, which is",
+    "       cluttered with broken timbers.  A wide passage comes",
+    "       from the north and turns to the east.  You can see",
+    "       that it gets quite small as it goes west."
+   ]
+  },
+  "Carpet room": {
+   "default": [
+    "       You are in a room with carpeting on all of the",
+    "       walls.  There are exits in all four walls."
+   ]
+  },
+  "Cave below mountain": {
+   "default": [
+    "       You are in a cave strewn with the bones of many",
+    "       previous unlucky visitors.  The path forks off to",
+    "       the north and east.  And there is a low passage",
+    "       heading west with scratches near the opening."
+   ],
+   "slam": [
+    "       You are in a cave strewn with the bones of many",
+    "       previous unlucky visitors.  The path forks off to",
+    "       the north and east.  And there is a low passage",
+    "       heading west with scratches near the opening.",
+    "       The door to the cave slams shut behind you as",
+    "       you enter."
+   ],
+   "opening": [
+    "       You are in a cave strewn with the bones of many",
+    "       previous unlucky visitors.  The path forks off to",
+    "       the north and east.  And there is a low passage",
+    "       heading west with scratches near the opening.",
+    "       There is light coming from an opening ave you."
+   ]
+  },
+  "Cellar": {
+   "default": [
+    "       You are in the wine cellar below the house.  There",
+    "       is a open trap door in the ceiling, but it is too",
+    "       far up to reach.  There is an opening in the east",
+    "       wall, and a path leads to the south."
+   ],
+   "inReach": [
+    "       You are in the wine cellar below the house.  There",
+    "       is a open trap door in the ceiling, and it is just",
+    "       barely in reach!  There is an opening in the east",
+    "       wall, and a path leads to the south."
+   ],
+   "doorClosed": [
+    "       You are in what looks like a wine cellar below some",
+    "       building.  There is a closed trap door in the",
+    "       ceiling, and it looks as though it locks from above.",
+    "       There are exits south and east."
+   ]
+  },
+  "Chasm": {
+   "default": [
+    "       You are on the west edge of a great chasm.  Below",
+    "       is the sound of running water.  The opposite side",
+    "       of the chasm is not visible.  There are pathways",
+    "       leading north, south and west."
+   ]
+  },
+  "Circular chamber": {
+   "default": [
+    "       You are in a large low circular chamber whose floor",
+    "       is an immense slab fallen from the ceiling.  North",
+    "       and south there once were large passages, but they",
+    "       are now filled with boulders.  Low small passages go",
+    "       east and west, and the east one quickly bends north",
+    "       around the boulders."
+   ],
+   "below": [
+    "       You are in a small circular chamber with a exit to",
+    "       the south and a hole in the ceiling."
+   ]
+  },
+  "Clay hall": {
+   "default": [
+    "       You are in a hallway of clay running north to south."
+   ]
+  },
+  "Coal room": {
+   "default": [
+    "       You are in a small plain room which smells strongly",
+    "       of coal gas.  There are passages leading south and",
+    "       east."
+   ]
+  },
+  "Computer room": {
+   "default": [
+    "       There is a large machine here with a slot and a",
+    "       viewing screen.  You can see doors to the south",
+    "       and east."
+   ]
+  },
+  "Corridor room 0": {
+   "default": [
+    "       You are in a east-west corridor with long metal",
+    "       bars lying parallel along the corridor.  Above",
+    "       you is the platform.  On the wall is a sign."
+   ]
+  },
+  "Corridor room 1": {
+   "default": [
+    "       You are in an east-west corridor with no obvious",
+    "       features.  The bars can still be seen following the",
+    "       corridor."
+   ]
+  },
+  "Corridor room 2": {
+   "default": [
+    "       You are in a room which curves from the west to the",
+    "       north.  There is a large door in the south wall here",
+    "       with a sign over the top.  Next to the door is an",
+    "       unmarked button."
+   ]
+  },
+  "Corridor room 3": {
+   "default": [
+    "       You are in a north-south corridor.  You cannot see",
+    "       anything worth mentioning."
+   ]
+  },
+  "Corridor room 4": {
+   "default": [
+    "       You are in a corridor which curves from the south to",
+    "       the west."
+   ]
+  },
+  "Corridor room 5": {
+   "default": [
+    "       You are in an east-west corridor with no obvious",
+    "       features."
+   ]
+  },
+  "Corridor room 6": {
+   "default": [
+    "       You are in an east-west corridor with no obvious",
+    "       features."
+   ]
+  },
+  "Corridor room 7": {
+   "default": [
+    "       You are in a room which curves from south to east.",
+    "       There are two ends of a broken cable emerging from",
+    "       the wall here."
+   ]
+  },
+  "Corridor room 8": {
+   "default": [
+    "       You are in a room which curves from the east to",
+    "       the north."
+   ]
+  },
+  "Corridor room 9": {
+   "default": [
+    "       You are in an east-west corridor with no obvious",
+    "       features."
+   ]
+  },
+  "Curtain of light": {
+   "default": [
+    "       You are in an elongated room with a curtain of light",
+    "       covering the west wall.  There are exits to the",
+    "       north and south.  The room is filled with the light",
+    "       from the curtain."
+   ]
+  },
+  "Dam": {
+   "default": [
+    "       You are on top of flood control dam #3.  To the west",
+    "       is an exit to what appears to be a vistors waiting",
+    "       room; to the south, a path leads back into the",
+    "       mountain.  There is also a path leading down.",
+    "       There is a bolt and a green bubble on a control",
+    "       panel."
+   ],
+   "glowing": [
+    "       You are on top of flood control dam #3.  To the west",
+    "       is an exit to what appears to be a vistors waiting",
+    "       room; to the south, a path leads back into the",
+    "       mountain.  There is also a path leading down.",
+    "       There is a bolt and a green bubble on a control",
+    "       panel.  The bubble is glowing softly."
+   ]
+  },
+  "Dark-room": {
+   "default": [
+    "       You are in a dark room.  A corridor leads back south",
+    "       to the eerie light.",
+    "       There is a sign written on the wall in here."
+   ]
+  },
+  "Debris room": {
+   "default": [
+    "       You are in a debris room field with stuff washed in",
+    "       from the surface.  A low wide passage with cobbles",
+    "       becomes plugged with mud and debris here, but an",
+    "       awkward canyon leads south and west.  There is a",
+    "       note on the wall."
+   ]
+  },
+  "Deep canyon": {
+   "default": [
+    "       You are on the south edge of a deep canyon.",
+    "       Passages lead off to the east, south and west.",
+    "       You can hear the sound of flowing water below."
+   ]
+  },
+  "Deep hole": {
+   "default": [
+    "       You are in a vertial shaft which seems to stretch",
+    "       for as far as you can see above and below you.  You",
+    "       can hear the sound of what may be water flowing",
+    "       below."
+   ]
+  },
+  "Deep ravine": {
+   "default": [
+    "       You are in a deep ravine at the base of a dam.",
+    "       There are pathways going up, south and west."
+   ],
+   "drained": [
+    "       You are in a deep ravine at the base of a dam.",
+    "       There are pathways going up, south and west.",
+    "       There is a spiral staircase going down here."
+   ]
+  },
+  "Desert": {
+   "default": [
+    "       There seems to be no road to follow except one to",
+    "       the north.  There are some bones in the sand.  A tall",
+    "       cactus throws a shadow over you."
+   ]
+  },
+  "Desert maze": {
+   "default": [
+    "       You are walking in a vast desert."
+   ],
+   "treesWest": [
+    "       You are walking in a vast desert.  There seems to be",
+    "       trees off to the west."
+   ],
+   "treesSouth": [
+    "       You are walking in a vast desert.  There seems to be",
+    "       trees off to the south."
+   ],
+   "treesEast": [
+    "       You are walking in a vast desert.  There seems to be",
+    "       trees off to the east."
+   ]
+  },
+  "Different mazes": {
+   "wording0": [
+    "       You are in a little maze of twisting passages.",
+    "       All different."
+   ],
+   "wording1": [
+    "       You are in a maze of little twisting passages.",
+    "       All different."
+   ],
+   "wording2": [
+    "       You are in a twisting little maze of passages.",
+    "       All different."
+   ],
+   "wording3": [
+    "       You are in a little twisting maze of passages.",
+    "       All different."
+   ],
+   "wording4": [
+    "       You are in a twisting maze of little passages.",
+    "       All different."
+   ],
+   "wording5": [
+    "       You are in a maze of twisting little passages.",
+    "       All different."
+   ]
+  },
+  "Dingy box room": {
+   "default": [
+    "       You are in a large dingy room filled with small",
+    "       brown and yellow boxes.  There is a square window",
+    "       on the front of each box, and a typewriter like",
+    "       panel laying in front.  One of the keys says 'NEXT'",
+    "       on it.  The rest are illegible.  There is a large",
+    "       amount of food refuse laying all over the floor.",
+    "       An elevator can be seen in the corner, but the",
+    "       stench is too strong to go near it."
+   ],
+   "doorOpen": [
+    "       You are in a large dingy room filled with small",
+    "       brown and yellow boxes.  There is a square window",
+    "       on the front of each box, and a typewriter like",
+    "       panel laying in front.  One of the keys says 'NEXT'",
+    "       on it.  The rest are illegible.  There is a large",
+    "       amount of food refuse laying all over the floor.",
+    "       An elevator can be seen in the corner, but the",
+    "       stench is too strong to go near it.  There is a opening l",
+    "       eading south."
+   ]
+  },
+  "Dining room": {
+   "default": [
+    "       There is light coming in from a grate above your",
+    "       head.  In front of you is a large table with six",
+    "       places set up for a meal. The food on the table has",
+    "       rotted and is of no use to you.  There are exits to",
+    "       the east and west."
+   ]
+  },
+  "Dinosaur room": {
+   "default": [
+    "       You are in what appears to have been the lair of a",
+    "       dinosaur.  Large bones (some as long as 50 feet)",
+    "       line the floor here.  There are obviously too heavy",
+    "       to carry.  You can see two exits from this room, one",
+    "       is west, and the other is to the north."
+   ]
+  },
+  "Draft-up": {
+   "default": [
+    "       You are in a large open chamber shaped like a bell.",
+    "       The ceiling is too far above you to be seen with the",
+    "       light you have.  There is an open passage going",
+    "       south.  In the north-east corner, there is a strong",
+    "       up-draft that seems to be carrying everything that",
+    "       goes near it up beyond sight.  It looks VERY dangerous!"
+   ],
+   "bell": [
+    "       You are in a large open chamber shaped like a bell.",
+    "       The ceiling is too far above you to be seen with the",
+    "       light you have.  There is an open passage going",
+    "       south.  In the north-east corner, there is a strong",
+    "       up-draft that seems to be carrying everything that",
+    "       goes near it up beyond sight.  Your bell rang once",
+    "       from the wind."
+   ]
+  },
+  "East bank fissure": {
+   "default": [
+    "       You are on the east band of a fissure slicing clear",
+    "       across the hall.  The mist is quite thick here, and",
+    "       the fissure is too wide to jump."
+   ],
+   "bridge": [
+    "       You are on the east band of a fissure slicing clear",
+    "       across the hall.  The mist is quite thick here, and",
+    "       the fissure is too wide to jump.  There is a crystal",
+    "       bridge spanning the fissure."
+   ]
+  },
+  "East end rainbow": {
+   "default": [
+    "       You are standing at the east end of a rainbow.",
+    "       The rainbow is shimmering before your eyes.  There",
+    "       is an exit to the south."
+   ],
+   "solid": [
+    "       You are standing at the east end of a rainbow.",
+    "       The rainbow is solid to your touch.  There",
+    "       is an exit to the south."
+   ]
+  },
+  "East end vast hall": {
+   "default": [
+    "       You are at one end of a vast hall stretchin forward",
+    "       out of sight to the west.  There are openings to",
+    "       either side.  The hall is filled with wisps of white",
+    "       mist swaying to and fro almost as if alive."
+   ]
+  },
+  "East forest": {
+   "default": [
+    "       You are in a dense forest.  You have tried to",
+    "       continue onward, but there doesn't seem to be",
+    "       anyway you can continue.  I would suggest going",
+    "       back where you came !"
+   ]
+  },
+  "East long hall": {
+   "default": [
+    "       You are at the east end of a very long hall.  There",
+    "       are exits going down, north and south."
+   ]
+  },
+  "East pit": {
+   "default": [
+    "       You are at the bottom of the eastern pit.",
+    "       There is a tiny little plant in the pit, murmuring",
+    "       \"water, water, ...\""
+   ],
+   "sixFoot": [
+    "       You are at the bottom of the eastern pit.",
+    "       There is a six foot plant in the put asking for",
+    "       water."
+   ],
+   "beanstalk": [
+    "       You are at the bottom of the eastern pit.",
+    "       There is a gigantic beanstalk stretching all the",
+    "       way up to the edge of the pit bellowing \"Water,",
+    "       water ...\""
+   ],
+   "shriveled": [
+    "       You are at the bottom of the eastern pit.",
+    "       There is a shriveled up plant here in the pit."
+   ],
+   "angry": [
+    "       You are at the bottom of the eastern pit.",
+    "       There is a large angry looking plant here which",
+    "       promptly throws you out of the pit."
+   ]
+  },
+  "East-west passage": {
+   "default": [
+    "       You are in a narrow passage leading east and west.",
+    "       There is a small hole in the ground just large",
+    "       enough for you to crawl into."
+   ]
+  },
+  "Echo room": {
+   "default": [
+    "       You are in a large room with a ceiling which cannot",
+    "       be detected from the ground.  There is a narrow",
+    "       passage from north to south and a small passage",
+    "       leading east.  The room is extremely noisy.  In",
+    "       fact, it is impossible to hear yourself think."
+   ],
+   "echoed": [
+    "       You are in a large room with a ceiling which cannot",
+    "       be detected from the ground.  There is a narrow",
+    "       passage from north to south and a small passage",
+    "       leading east.  The room is extremely noisy.  In",
+    "       fact, it is difficult to hear yourself think."
+   ]
+  },
+  "Eerie light room": {
+   "default": [
+    "       You're in a small chamber lit by an eerie green",
+    "       light.  An extremely narrow tunnel exits to the",
+    "       west.  A dark corridor leads north."
+   ]
+  },
+  "Egyptian tomb": {
+   "default": [
+    "       You are in a room which looks like an egyptian tomb.",
+    "       There are passages leading south and east.  In one",
+    "       corner is a coffin covered with rich jewels.  It is",
+    "       obvious that it is unmoveable and the jewels are",
+    "       there to stay."
+   ]
+  },
+  "Elevator": {
+   "default": [
+    "       You are in what appears to be an elevator.  To your",
+    "       left is the remains of a control panel.  Some",
+    "       previous adventurer must have smashed the panel with",
+    "       his sword.  As you turn to look around you, the door",
+    "       that you entered through closes, and the elevator",
+    "       starts to move down.  Almost as sudden as it started",
+    "       to move, it stops and reverses travel.  This motion",
+    "       continues."
+   ]
+  },
+  "End of canyon": {
+   "default": [
+    "       The canyon runs into a mass of boulders -- Dead end!"
+   ]
+  },
+  "Factory": {
+   "default": [
+    "       There are many old machines here of unknown uses.",
+    "       The only exit is to the north."
+   ]
+  },
+  "Featureless room": {
+   "default": [
+    "       You are in a small featureless room.  There are no",
+    "       apparent exits."
+   ]
+  },
+  "Fire station": {
+   "default": [
+    "       There is a large red truck here that is old and",
+    "       inoperable.  There is a manhole in the floor and a",
+    "       pole leading up.  The manhole is closed."
+   ],
+   "open": [
+    "       There is a large red truck here that is old and",
+    "       inoperable.  There is a manhole in the floor and a",
+    "       pole leading up.  The manhole is open."
+   ]
+  },
+  "Flashing room": {
+   "default": [
+    "       The room is filled with brilliant flashing lights.",
+    "       If is hard to see the openings in the north, south",
+    "       and east walls."
+   ]
+  },
+  "Foggy mist": {
+   "default": [
+    "       The current is very strong here!  Your feet are",
+    "       slipping along the bed of the river.  You see a fog",
+    "       of mist ahead of you as you are being drawn against",
+    "       all of your struggling into the fog."
+   ]
+  },
+  "Fork in road": {
+   "default": [
+    "       The road comes to a fork with roads going north,",
+    "       south, and east.  There is a sign at the fork and",
+    "       to the north you can see steep hills but to the",
+    "       south the road is level for as far as you can see."
+   ]
+  },
+  "Forked path": {
+   "default": [
+    "       The path forks here.  The left fork leads north.  A",
+    "       dull rumbling seems to get louder in that direction.",
+    "       The right fork leads east down a gentle slope.  The",
+    "       main corridor enters from the west."
+   ]
+  },
+  "Giant room": {
+   "default": [
+    "       You are in a giant room where the ceiling is too far",
+    "       up to see with the light available.  There is",
+    "       nothing of interest here other then the openings in",
+    "       the south and west walls."
+   ]
+  },
+  "Glass hall": {
+   "default": [
+    "       You are in a hallway of opaque glass which runs",
+    "       north to south."
+   ]
+  },
+  "Granite wall": {
+   "default": [
+    "       You are in a small chamber, which appears to have",
+    "       been part of a coal mine.  On the south wall of the",
+    "       chamber the letters \"GRANITE WALL\" are etched in the",
+    "       rock.  To the east is a long passage, and to the",
+    "       north is a small opening."
+   ]
+  },
+  "Hissing room": {
+   "default": [
+    "       There is a groove running from one end of this room",
+    "       to the other.  There are exits to the north, east,",
+    "       and to the west.  Yuo can hear a loud hissing sound",
+    "       that seems to come closer and then back away."
+   ]
+  },
+  "Hose room": {
+   "default": [
+    "       There is a hose which emerges from the center of",
+    "       this room.  There are exits to the north and south."
+   ]
+  },
+  "Ice room": {
+   "default": [
+    "       You are in a small chamber about 10x10x10 feet.  The",
+    "       walls, ceiling and floor are made of ice.  It is",
+    "       very cold here.  I would advise spending as little",
+    "       time as possible in this room.  There are exits to",
+    "       the south and west."
+   ]
+  },
+  "Intersecting corridors": {
+   "default": [
+    "       You are at an interscention of corridors leading in",
+    "       all directions."
+   ]
+  },
+  "Large steel door": {
+   "default": [
+    "       You are in a large room where all the walls are made",
+    "       of steel.  In the east wall is a hole.",
+    "       There is a closed door in the west wall."
+   ],
+   "open": [
+    "       You are in a large room where all the walls are made",
+    "       of steel.  In the east wall is a hole.",
+    "       There is an open door in the west wall."
+   ]
+  },
+  "Lava room": {
+   "default": [
+    "       You have slid into a room full of molten lava.",
+    "       Better luck next time."
+   ]
+  },
+  "Library": {
+   "open": [
+    "       You have entered what appears to be a library. There",
+    "       are stacks of books laying all over the room.  Most",
+    "       of the books crumble at your touch.  You see a door",
+    "       leading to the north and there is a drain in the",
+    "       floor.  The drain in open."
+   ],
+   "default": [
+    "       You have entered what appears to be a library. There",
+    "       are stacks of books laying all over the room.  Most",
+    "       of the books crumble at your touch.  You see a door",
+    "       leading to the north and there is a drain in the",
+    "       floor."
+   ]
+  },
+  "Low window": {
+   "default": [
+    "       You are at a low window overlooking a huge pit,",
+    "       which extends up out of sight.  A floor is",
+    "       distinctly visible over 50 feet below.  Traces of",
+    "       white mist cover the floor of the pit, becoming",
+    "       thicker to the right.  Marks in the dust around the",
+    "       window suggest that someone has been here recently.",
+    "       Directly across the pit from you and 25 feet away",
+    "       there is a similar window looking into a lighted",
+    "       room.  A shadowy figure can be seen there peering",
+    "       at you.  The only obvious exit is to the north."
+   ]
+  },
+  "Magnificant cavern": {
+   "default": [
+    "       You are in a magnificent cavern with a rushing",
+    "       stream, which cascades over a sparkling waterfall",
+    "       into a roaring whirlpool which disappears through a",
+    "       hole in the floor.  A lone passage exits to the",
+    "       north."
+   ]
+  },
+  "Maintenance room": {
+   "default": [
+    "       You are in what appears to have been the maintenance",
+    "       room for the dam, judging by the assortment of tool",
+    "       chests around the room.  Apparently, this room has",
+    "       been ransacked recently, for most of the valuable",
+    "       equipment is gone.  On the wall in front of you is a",
+    "       panel of buttons, which are unlabeled.  They are of",
+    "       different colors: blue, yellow, brown and red.  The",
+    "       only exit to this room is to the south."
+   ]
+  },
+  "Manhole": {
+   "default": [
+    "       There is a damp passage leading to the east.  A",
+    "       manhole is above you.  The manhole is open."
+   ],
+   "closed": [
+    "       There is a damp passage leading to the east.  A",
+    "       manhole is above you.  The manhole is closed."
+   ]
+  },
+  "Mine entrance": {
+   "default": [
+    "       You are standing at the entrance of what might have",
+    "       been a coal mine.  To the north and west are",
+    "       entrances to the mine, and there is another exit at",
+    "       the south end of the room."
+   ]
+  },
+  "Mine room": {
+   "default": [
+    "       You are in a large room, in the middle of which is a",
+    "       darkness below.To the east and south are exits",
+    "       from this room."
+   ]
+  },
+  "Mine shaft": {
+   "default": [
+    "       You are in a narrow tunnel with large wooden beams",
+    "       running across the ceiling and around the walls.  A",
+    "       path from the south splits into paths running east",
+    "       and north."
+   ]
+  },
+  "Moss room": {
+   "default": [
+    "       You are in a small chamber that has moss hanging",
+    "       from the ceiling.  There are exits leading to the",
+    "       east and south."
+   ]
+  },
+  "Mountain": {
+   "default": [
+    "       You are standing on the slope of a very steep",
+    "       mountain.  To the west you see a group of trees.",
+    "       There is an opening down into the depths of the",
+    "       mountain."
+   ]
+  },
+  "Narrows": {
+   "default": [
+    "       The stream gets narrower here.  To the west the",
+    "       stream turns into a thin line of water."
+   ]
+  },
+  "North forest": {
+   "default": [
+    "       You are in a dense forest.  You have tried to",
+    "       continue onward, but there doesn't seem to be",
+    "       anyway you can continue.  I would suggest going",
+    "       back where you came !"
+   ]
+  },
+  "North-south passage": {
+   "default": [
+    "       You are standing in a north-south passage.  The",
+    "       floor is covered with small rocks which makes your",
+    "       walking very dangerous.  Caution is recommended."
+   ]
+  },
+  "Oasis": {
+   "default": [
+    "       You are at an oasis.  It might be a good idea to",
+    "       rest here and recover from the heat.  The only",
+    "       directions you can travel lead back into the desert."
+   ]
+  },
+  "Orchard": {
+   "default": [
+    "       You have entered an orchard of trees.  The trees have",
+    "       some strange type of fruit on them,  A shed can be",
+    "       seen to the west.  A road leads to the south and",
+    "       the mountains loom in the east."
+   ]
+  },
+  "Out room": {
+   "default": [
+    "       You are in a small chamber with a door leading north",
+    "       with a sign over it.  There is an exit going back",
+    "       south."
+   ]
+  },
+  "Outer edge cavern": {
+   "default": [
+    "       You are following a wide path around the outer edge",
+    "       of a large cavern.  Far below, through a heavy mist,",
+    "       strange splashing noises can be heard.  The mist",
+    "       rises up through a fissure in the ceiling.  The path",
+    "       exits to the south and west."
+   ]
+  },
+  "Outside building": {
+   "default": [
+    "         You are standing west of a small building in a",
+    "       forest.  There is a small stream flowing out of",
+    "       the building and down a little gulley.  There is",
+    "       a road leading off to the west."
+   ]
+  },
+  "Padded room": {
+   "default": [
+    "       This room has a soft padding on all of the walls",
+    "       evidently to keep the adventurer from harming",
+    "       him or herself.  You see a door in the north wall",
+    "       and also one in the south."
+   ]
+  },
+  "Paper room": {
+   "default": [
+    "       There is a room with passages leading north, south",
+    "       and east.  There is an old scrap of paper hangin",
+    "       on the wall."
+   ]
+  },
+  "Pedestal room": {
+   "default": [
+    "       You are in a large room.  In the center of the room",
+    "       is a large pedestal of some sort.  To the west is a",
+    "       narrow twisting tunnel.  Above you is a large dome",
+    "       painted with the scenes depicting elvish hacking",
+    "       rites.  Up around the edge of the dome (20 feet up)",
+    "       is a wooden railing.  A rope dangles about 2 feet",
+    "       above your head.  An opening leads to the north."
+   ]
+  },
+  "Platform": {
+   "default": [
+    "       You are standing on some type of platform. Below you",
+    "       a corridor stretchs to the east and west for as far",
+    "       as you can see.  There are two metal bars lying in",
+    "       the center of the corridor extending the length of",
+    "       the corridor."
+   ],
+   "trainIn": [
+    "       You are standing on some type of platform.  In front",
+    "       of you (north) is an open sliding door leading into",
+    "       a small chamber.  Within the chamber can be seen",
+    "       several rows of chairs."
+   ]
+  },
+  "Pretty room": {
+   "default": [
+    "       You are in a fabulously furnished room.  The walls",
+    "       are coated with velvet, which the floor is smothered",
+    "       with plush white carpet.  There are exits to the",
+    "       north and to the south."
+   ]
+  },
+  "Riddle room": {
+   "shadow": [
+    "       You are in a square room with exits to the south and",
+    "       north.  On one wall is an inscription that reads:",
+    "       No one may pass through this door unless they can",
+    "       solve this riddle:",
+    "       What goes over land & sea with equal swiftness,",
+    "       carries no rider, and leaves no trace of its path?",
+    "       In the west wall is a wooden door which is locked."
+   ],
+   "shadowOpen": [
+    "       You are in a square room with exits to the south and",
+    "       north.  On one wall is an inscription that reads:",
+    "       No one may pass through this door unless they can",
+    "       solve this riddle:",
+    "       What goes over land & sea with equal swiftness,",
+    "       carries no rider, and leaves no trace of its path?",
+    "       There is an open wooden door in the west wall."
+   ],
+   "e": [
+    "       You are in a square room with exits to the south and",
+    "       north.  On one wall is an inscription that reads:",
+    "       No one may pass through this door unless they can",
+    "       solve this riddle:",
+    "       The beginning of eternity,",
+    "       The end of time and space,",
+    "       The beginning of every end,",
+    "       And the end of every race.",
+    "       In the west wall is a wooden door which is locked."
+   ],
+   "eOpen": [
+    "       You are in a square room with exits to the south and",
+    "       north.  On one wall is an inscription that reads:",
+    "       No one may pass through this door unless they can",
+    "       solve this riddle:",
+    "       The beginning of eternity,",
+    "       The end of time and space,",
+    "       The beginning of every end,",
+    "       And the end of every race.",
+    "       There is an open wooden door in the west wall."
+   ],
+   "well": [
+    "       You are in a square room with exits to the south and",
+    "       north.  On one wall is an inscription that reads:",
+    "       No one may pass through this door unless they can",
+    "       solve this riddle:",
+    "       What is as deep as a house is tall,",
+    "       round as a bowl,",
+    "       and all the kings horses couldn't draw it up?",
+    "       In the west wall is a wooden door which is locked."
+   ],
+   "cow": [
+    "       You are in a square room with exits to the south and",
+    "       north.  On one wall is an inscription that reads:",
+    "       No one may pass through this door unless they can",
+    "       solve this riddle:",
+    "       Four stiff standers,",
+    "       Four dilly danders,",
+    "       Two lookers,",
+    "       Two crookers,",
+    "       And a long wiggle waggle.",
+    "       What is it?",
+    "       In the west wall is a wooden door which is locked."
+   ],
+   "wellOpen": [
+    "       You are in a square room with exits to the south and",
+    "       north.  On one wall is an inscription that reads:",
+    "       No one may pass through this door unless they can",
+    "       solve this riddle:",
+    "       What is as deep as a house is tall,",
+    "       round as a bowl,",
+    "       and all the kings horses couldn't draw it up?",
+    "       There is an open wooden door in the west wall."
+   ],
+   "cowOpen": [
+    "       You are in a square room with exits to the south and",
+    "       north.  On one wall is an inscription that reads:",
+    "       No one may pass through this door unless they can",
+    "       solve this riddle:",
+    "       Four stiff standers,",
+    "       Four dilly danders,",
+    "       Two lookers,",
+    "       Two crookers,",
+    "       And a long wiggle waggle.",
+    "       What is it?",
+    "       There is an open wooden door in the west wall."
+   ]
+  },
+  "River room": {
+   "default": [
+    "       There is a shallow river in the center of the room",
+    "       which blocks any exit other than the way you came",
+    "       in.  There are doors in the east and west walls."
+   ]
+  },
+  "Round room": {
+   "default": [
+    "       You are in a round room where your compass doesn't",
+    "       seem to work properly.  There are exits in all",
+    "       directions but you can't be sure where they will",
+    "       lead!"
+   ]
+  },
+  "Rumbling east/west": {
+   "default": [
+    "       You are in a long east/west corridor.  A faint",
+    "       rumbling noise can be heard in the distance."
+   ]
+  },
+  "Secret canyon": {
+   "default": [
+    "       You are in a secret canyon which here runs east to",
+    "       west."
+   ]
+  },
+  "Sedimentary rock": {
+   "default": [
+    "       You are in a large room carved out of sedimentary",
+    "       rock.  The floor and walls are littered with bits of",
+    "       shells embedded in the stone.  A low hands-and-knees",
+    "       passage enters from the east."
+   ]
+  },
+  "Shed": {
+   "default": [
+    "       You are inside a small tool shed.  Unfortunately,",
+    "       some previous adventurer has taken most if not all",
+    "       of the valuable items.  There doesn't seem to be",
+    "       any exit other than the door to the east."
+   ]
+  },
+  "Skeleton room": {
+   "default": [
+    "       There are skeletons embeded in the walls of this",
+    "       room.  It seems that they have been here for ages.",
+    "       There is a door in the west wall and an opening to",
+    "       the south."
+   ]
+  },
+  "Slippery room": {
+   "default": [
+    "       You are in a room with a long very slippery walkway.",
+    "       The path leads to the edge of a hole and there are",
+    "       exits off to the east and west.  But, you may not be",
+    "       able to stop at these exits because of the slime",
+    "       that is on the path."
+   ]
+  },
+  "Small building": {
+   "default": [
+    "       You are inside the small building.  You discover",
+    "       that this is a one room house.  There are broken",
+    "       windows in all four walls.  There is debris spread",
+    "       over the entire floor and it is obvious that there",
+    "       hasn't been anyone here for a long time.  Over in",
+    "       the corner there is a large open trophy case.",
+    "       There is a large rug covering most of the floor."
+   ],
+   "trapClosed": [
+    "       You are inside the small building.  You discover",
+    "       that this is a one room house.  There are broken",
+    "       windows in all four walls.  There is debris spread",
+    "       over the entire floor and it is obvious that there",
+    "       hasn't been anyone here for a long time.  Over in",
+    "       the corner there is a large open trophy case.",
+    "       There is a rug heaped in the corner, and a closed",
+    "       trap door in the middle of the floor."
+   ],
+   "trapOpen": [
+    "       You are inside the small building.  You discover",
+    "       that this is a one room house.  There are broken",
+    "       windows in all four walls.  There is debris spread",
+    "       over the entire floor and it is obvious that there",
+    "       hasn't been anyone here for a long time.  Over in",
+    "       the corner there is a large open trophy case.",
+    "       There is a rug heaped in the corner, and an open",
+    "       trap door in the middle of the floor."
+   ]
+  },
+  "Small chamber": {
+   "default": [
+    "       You are in a small chamber filled with large",
+    "       boulders.  The walls are very warm, causing the air",
+    "       in the room to be almost stifling from the heat.",
+    "       The only exit is the crawl heading west, through",
+    "       which is coming a low rumbling."
+   ]
+  },
+  "Small crawlway": {
+   "default": [
+    "       You are in a small crawlway going east to west.",
+    "       There is a spiral staircase going up in the north",
+    "       end of the room."
+   ]
+  },
+  "Small pit": {
+   "default": [
+    "       At your feet is a small pit breathing traces of",
+    "       white mist.  An east passage ends here except for a",
+    "       small crack leading on.  The crack is far too narrow",
+    "       to squeeze through.  There are paths heading north,",
+    "       south and east."
+   ]
+  },
+  "South forest": {
+   "default": [
+    "       You are in a dense forest.  You have tried to",
+    "       continue onward, but there doesn't seem to be",
+    "       anyway you can continue.  I would suggest going",
+    "       back where you came !"
+   ]
+  },
+  "Spiral room": {
+   "default": [
+    "       The room spirals to an exit to the north.  There is",
+    "       a pole in the center of the room going down."
+   ]
+  },
+  "Splendid chamber": {
+   "default": [
+    "       You are in a splendid chamber thirty feet high.  The",
+    "       walls are frozen rivers of orange stone.  A good",
+    "       passage exists from the east."
+   ]
+  },
+  "Stalactite room": {
+   "default": [
+    "       A large stalactite extends from the roof and almost",
+    "       reaches the floor below.  You could climb down it,",
+    "       and jump safely to the floor, but having done so you",
+    "       would not be able to reach it to climb back up.",
+    "       There is a path leading north."
+   ]
+  },
+  "Stone all": {
+   "default": [
+    "       You are in a hallway of stone which exits to the",
+    "       east and south."
+   ]
+  },
+  "Stream divide": {
+   "default": [
+    "       The river divides here and flows from the south to",
+    "       the north and west.  The current picks up in the",
+    "       river traveling to the north.  The river to the west",
+    "       seems to get smaller."
+   ]
+  },
+  "Stream grate": {
+   "default": [
+    "       There is a grating in the dirt here that the water",
+    "       flows into.  The area is surrounded on three sides",
+    "       by steep unclimbable cliffs.  The grate is locked."
+   ],
+   "open": [
+    "       There is a grating in the dirt here that the water",
+    "       flows into.  The area is surrounded on three sides",
+    "       by steep unclimbable cliffs.  The grate is open."
+   ]
+  },
+  "Surface room": {
+   "default": [
+    "       You have emerged on the surface.  To the north is a",
+    "       vast desert.  As you turn to look behind you, the",
+    "       opening you just came through closes shut as if by",
+    "       magic.  It is obvious that you won't be returning",
+    "       that direction."
+   ]
+  },
+  "Tall e/w canyon": {
+   "default": [
+    "       You are in a tall east/west canyon.  A low tight",
+    "       crawl goes 3 feet north and drops straight down."
+   ]
+  },
+  "Temple": {
+   "default": [
+    "       You are in what appears to be a holy temple.  On",
+    "       three walls there are fine inscriptions in some",
+    "       language that is unfamiliar to you.  The fourth wall",
+    "       (west) leads into the darkness.  There are doors in",
+    "       the east and north walls.You can hear soft",
+    "       chanting from above."
+   ],
+   "silent": [
+    "       You are in what appears to be a holy temple.  On",
+    "       three walls there are fine inscriptions in some",
+    "       language that is unfamiliar to you.  The fourth wall",
+    "       (west) leads into the darkness.  There are doors in",
+    "       the east and north walls."
+   ]
+  },
+  "Top of rainbow": {
+   "default": [
+    "       You are on top of the rainbow.  Far below you lies",
+    "       the area you have been walking through.  You can",
+    "       make out no details."
+   ]
+  },
+  "Top steep incline": {
+   "default": [
+    "       You are at the top of a steep incline above a large",
+    "       room.  You could climb down here, but you would not",
+    "       be able to climb back up.  There is a passage",
+    "       leading back to the east."
+   ]
+  },
+  "Train": {
+   "default": [
+    "       You are in an oblong room with two rows of chairs",
+    "       along the full length of the room.  In one end,",
+    "       there is a control panel with two buttons on it.",
+    "       One button is marked \"GO\" and the other button is",
+    "       marked \"STOP\"."
+   ]
+  },
+  "Troll room": {
+   "default": [
+    "       You are in a room with passages leading in all",
+    "       directions.  There are large scratches in the walls."
+   ]
+  },
+  "Two pit room east": {
+   "default": [
+    "       You are at the east end of a two pit room.  Below",
+    "       you is a deep pit.  If you climb down, it is",
+    "       doubtful that you will be able to climb back up.",
+    "       There are also openings in the east and west walls",
+    "       and a passage leading off to the south."
+   ]
+  },
+  "Two pit room west": {
+   "default": [
+    "       You are in the west end of a two pit room.  Below",
+    "       you is a small pit which you shouldn't have any",
+    "       trouble jumping out of.  There are also passages",
+    "       leading west and east."
+   ]
+  },
+  "Under drain": {
+   "default": [
+    "       A passage leads west from here.  There is a drain",
+    "       above you.  The drain is closed."
+   ],
+   "open": [
+    "       A passage leads west from here.  There is a drain",
+    "       above you.  The drain is open."
+   ]
+  },
+  "Underground reservoir": {
+   "default": [
+    "       You are at the edge of a large underground",
+    "       reservoir.  An opaque cloud of white mist fills the",
+    "       room and rises rapidly upward.  The lake is fed by",
+    "       a stream, which tumbles out of a hole in the wall",
+    "       about 10 feet overhead and splashes noisely into the",
+    "       water somewhere in the mist.  The only passage goes",
+    "       to the north."
+   ]
+  },
+  "Waiting room": {
+   "default": [
+    "       This room appears to have been the waiting room for",
+    "       groups touring the dam.  There is an exit to the",
+    "       north marked PRIVATE, and an exit to the east."
+   ]
+  },
+  "Warm walls": {
+   "default": [
+    "       The walls are quite warm here.  From the north can",
+    "       be heard a steady roar, so loud that the entire cave",
+    "       seems to be trembling.  Another passage leads south."
+   ]
+  },
+  "Waterfall": {
+   "default": [
+    "       Suddenly the direction of your travel has changed!",
+    "       You feel weightless and your feet are no longer",
+    "       dragging on the bottom of the river.  In fact you",
+    "       are falling down a very high waterfall.  Good luck!"
+   ]
+  },
+  "West bank fissure": {
+   "default": [
+    "       You are on the west bank of a fissure slicing clear",
+    "       across the hall.  The mist is quite thick here, and",
+    "       the fissure is two wide to jump.  There is a passage",
+    "       going west.  There is a crystal bridge spanning the",
+    "       fissure."
+   ]
+  },
+  "West end rainbow": {
+   "default": [
+    "       You are at the west end of a rainbow.  The rainbow",
+    "       seems to have a solid form to it.  There is an exit",
+    "       to the north."
+   ]
+  },
+  "West end vast hall": {
+   "default": [
+    "       You are at one end of a vast hall stretching forward",
+    "       out of sight to the east.  There are openings to",
+    "       either side and to the west.  The hall is filled",
+    "       with wisps of white mist swaying to and fro almost",
+    "       as if alive."
+   ]
+  },
+  "West long hall": {
+   "default": [
+    "       You are at the west end of a very long featureless",
+    "       hall.  The hall joins up with a narrow north/south",
+    "       passage at this end."
+   ]
+  },
+  "West pit": {
+   "default": [
+    "       You are in the bottom of the west pit of the two pit",
+    "       room.  In one corner, there is a small pool of oil."
+   ]
+  },
+  "Wide room": {
+   "default": [
+    "       You are in a rather wide room.  To the west and",
+    "       north are passages leaving the room."
+   ]
+  },
+  "Wide stream": {
+   "default": [
+    "       The stream widens here to a shallow river and",
+    "       continues northward.  It is banked on both sides by",
+    "       tall trees that grow so close together that entrance",
+    "       to the forest is impossible."
+   ]
+  },
+  "Windy room": {
+   "default": [
+    "       You are in a very windy passage.  The force of the",
+    "       wind almost knocks you over.  Exits are north, east",
+    "       and west."
+   ]
+  }
+ },
+ "help": [
+  [
+   "      Fighting:",
+   "           There are a number of creatures within the",
+   "      dungeon that you will encounter in your travels!",
+   "           The troll sits in one room waiting for his prey",
+   "      to come along.  Once you enter the room of the",
+   "      troll, you can not leave until he is dead.",
+   "           The thief wanders around the dungeon looking",
+   "      for valuable objects to steal.  He will not appear",
+   "      in places that are well lit since it is harder to",
+   "      steal there.  The thief will not bar your exits, but",
+   "      will consider taking a swing at you at any time.",
+   "           To fight any of these, you say something like",
+   "      \"<attack> <villain> with <weapon>\" where <attack>",
+   "      could be some verb meaning to attack, kill, fight,",
+   "      etc., <villain> is the villain you have encountered,",
+   "      and <weapon> is some weapon you are carrying."
+  ],
+  [
+   "      Moving around the dungeon:",
+   "           To move from one location to another, type the",
+   "      compass direction you wish to travel.  Each location",
+   "      will tell you where you can go from there, however,",
+   "      not all directions are given in every case.  It is",
+   "      advisable, then, to try different directions in each",
+   "      room.  The primary directions are north, south,",
+   "      east, west, up and down.  Ocassionally, some",
+   "      combination will be valid also, i.e., north-west,",
+   "      but these will be rare and are documented.  Other",
+   "      commands will be meaningful in different locations.",
+   "      The Lamp:",
+   "           The lamp is useful in finding your way through",
+   "      the perils of the dungeon.  Since most locations are",
+   "      inherently dark, the lamp is used to \"light the",
+   "      way\".  The problem is that the lamp can and will run",
+   "      out of gas.  It is important, then, to move about",
+   "      your tasks as fast as possible."
+  ],
+  [
+   "      Here is a list of the objects found in Adventure:",
+   "      (weight of item is in ( ), total weight you can carry=25)",
+   "         pocket knife(1)               wrench(1)",
+   "         large sword(2)                painting(2)",
+   "         skeleton keys(1)              pot of gold(2)",
+   "         gas lamp(1)                   large emerald(2)",
+   "         matches(1)                    shovel(1)",
+   "         faint map(1)                  crown(2)",
+   "         coil or rope(1)               brick(1)",
+   "         jade figurine(2)              crystal sphere(2)",
+   "         huge diamond(2)               birds nest(2)",
+   "         burned-out lantern(1)         jewel-encrusted egg(2)",
+   "         bag of coins(2)               clockwork canary(2)",
+   "         platinum bar(2)               statue(2)",
+   "         pearl necklace(2)             gas can(1)",
+   "         hand mirror(2)                tin cup(1)",
+   "         ruby(1)                       bottle of water(1)",
+   "         crystal trident(1)            rusty rod(1)",
+   "         torch(1)                      bible(1)",
+   "         sapphire bracelet(2)          atomizer(1)",
+   "         fancy violin(2)               pair of boots(1)",
+   "         grail(1)                      computer card(1)",
+   "         bell(1)                       text book(1)",
+   "         candle(1)"
+  ],
+  [
+   "    This is the list of SOME of the vocabulary used:",
+   "    Movement:",
+   "      up, u, climb",
+   "      down, d, descend",
+   "      north, n",
+   "      south, s",
+   "      west, w",
+   "      east, e",
+   "    Take something:",
+   "      get, take, pick up, grab, remove, keep",
+   "    Put something:",
+   "      put, drop, set down, dump",
+   "    Turn on or turn off:",
+   "      on, turn on, light, off, turn off, put out",
+   "    Miscellaneous:",
+   "      exit, leave, return, out, outside",
+   "      move, push, lift, press",
+   "      fill, load, replenish, pour",
+   "      jump, dive, leap",
+   "    and more..."
+  ],
+  [
+   "    Rooms in Adventure:",
+   "   1) Riddle room                26) Oasis",
+   "   2) Padded room                27) Magnificant cavern",
+   "   3) East forest                28) Above dome",
+   "   4) West bank fissure          29) Train",
+   "   5) Hose room                  30) Small building",
+   "   6) Tomb                       31) Small crawlway",
+   "   7) Outer edge cavern          32) Mountain",
+   "   8) Rumbling east/west         33) East end vast hall",
+   "   9) Alcove                     34) Ice room",
+   "  10) West end rainbow           35) Different mazes",
+   "  11) Egyptian tomb              36) Desert",
+   "  12) Two pit room east          37) Bottom of shaft",
+   "  13) Curtain of light           38) Corridor room 6",
+   "  14) Stone all                  39) Chasm",
+   "  15) North forest               40) Wide room",
+   "  16) West pit                   41) Flashing room",
+   "  17) Tall e/w canyon            42) Corridor room 1",
+   "  18) Dam                        43) Splendid chamber",
+   "  19) Armory                     44) Corridor room 7",
+   "  20) Anteroom                   45) Small pit",
+   "  21) Elevator                   46) Out room",
+   "  22) Foggy mist                 47) Breath-taking view",
+   "  23) East bank fissure          48) Platform",
+   "  24) East end rainbow           49) Library",
+   "  25) Mine entrance              50) Entrance to hades"
+  ],
+  [
+   "    Rooms in Adventure:",
+   "  51) Surface room               76) Cave below mountain",
+   "  52) Bat room                   77) Temple",
+   "  53) Pedestal room              78) Hades",
+   "  54) Corridor room 9            79) Corridor room 8",
+   "  55) Dinosaur room              80) Waiting room",
+   "  56) Mine shaft                 81) End of canyon",
+   "  57) Stream grate               82) South forest",
+   "  58) Desert maze                83) Debris room",
+   "  59) Featureless room           84) Small chamber",
+   "  60) North-south passage        85) Bag room",
+   "  61) Aura room                  86) Wide stream",
+   "  62) Broken timbers             87) Corridor room 0",
+   "  63) Tomb sub-chamber           88) Stream divide",
+   "  64) Intersecting corridors     89) Warm walls",
+   "  65) Deep canyon                90) Altar",
+   "  66) Fire station               91) Maintenance room",
+   "  67) Paper room                 92) Top steep incline",
+   "  68) Giant room                 93) Brick hall",
+   "  69) Under drain                94) \"L\" shaped room",
+   "  70) Orchard                    95) Draft-up",
+   "  71) East long hall             96) Outside building",
+   "  72) Top of rainbow             97) Corridor room 5",
+   "  73) Mine room                  98) Computer room",
+   "  74) Narrows                    99) Animal room",
+   "  75) Spiral room               100) Circular chamber"
+  ],
+  [
+   "    Rooms in Adventure:",
+   " 101) Brink of pit              125) Underground reservoir",
+   " 102) West long hall            126) Glass hall",
+   " 103) Fork in road              127) Waterfall",
+   " 104) Moss room                 128) Deep hole",
+   " 105) Slippery room             129) Forked path",
+   " 106) Windy room                130) Eerie light room",
+   " 107) Hissing room              131) Lava room",
+   " 108) 25 foot n/s canyon        132) Round room",
+   " 109) East pit                  133) Large steel door",
+   " 110) Stalactite room           134) Circular chamber",
+   " 111) Dining room               135) Manhole",
+   " 112) Clay hall                 136) Pretty room",
+   " 113) Secret canyon             137) VICTORY!",
+   " 114) Echo room                 138) Dark-room",
+   " 115) Factory                   139) Alike maze",
+   " 116) Dingy box room            140) East-west passage",
+   " 117) Sedimentary rock          141) Troll room",
+   " 118) Skeleton room             142) Cellar",
+   " 119) Granite wall              143) Low window",
+   " 120) Shed                      144) Carpet room",
+   " 121) Corridor room 4           145) River room",
+   " 122) Coal room                 146) West end vast hall",
+   " 123) Two pit room west         147) Deep ravine",
+   " 124) Corridor room 2           148) Corridor room 3"
+  ]
+ ]
+}

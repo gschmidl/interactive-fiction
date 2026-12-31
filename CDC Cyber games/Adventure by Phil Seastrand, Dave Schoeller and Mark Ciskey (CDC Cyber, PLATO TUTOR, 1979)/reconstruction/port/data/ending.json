@@ -1,0 +1,135 @@
+{
+ "_about": "NOT FROM THE ORIGINAL. Nobody has ever seen the lesson's ending; of its five rooms only the names in the game's room list are known. This file fills the gap from the game it was adapted from (idea: gschmidl, 2026-12-30): scenes and texts follow the mainframe Zork (Dungeon), and Zork I to III where those have more, shortened and reworded the way the PLATO authors did with Zork's other rooms. It is laid over the reconstruction when a game starts; '?original' in the address, or ending: false, leaves it out. Format as in rooms.json, screens.json, actions.json and chances.json.",
+ "certainty": "invented",
+ "why": {
+  "threshold": "about 860 points of everything known can be had without oil refills, so 800 asks for a nearly complete game",
+  "Windy room": "in Zork the cave where the wind blows out the candles has a staircase down to the Entrance to Hades",
+  "exorcise": "a word the original knows and has no use for, like hades, bodies, heads, poles, remains and implementor; it stands for Zork's ceremony with bell, book and candles",
+  "score": "45 points, so that a complete game ends at 900 or more: the top rank, Dungeon Master, which cannot be reached without them or the oil",
+  "dark": "Zork's crypt: put out the light and wait. Letters that glow in the dark are Zork II's",
+  "VICTORY!": "the cloaked figure of the mainframe crypt and the farewell of Zork III. Zork's own endgame between the two (mirrors, quiz, cells) has no rooms in the PLATO list"
+ },
+ "threshold": 800,
+ "darkness": 12,
+ "score": {"exorcised": {"value": 10}, "tombOpen": {"value": 10}, "victory": {"value": 20}},
+ "opens": ["Far below you, stone grinds on stone.  A gust of", "wind brings up the wailing of thousands of voices."],
+ "glow": ["Faint letters begin to glow on the wall.  They say:", "\"Patience.\""],
+ "askName": ["By what name shall the dungeon remember its master?"],
+ "verbs": {"exorcism": "exorcise", "exorcize": "exorcise"},
+ "exits": {"Windy room": {"down": {"to": "Entrance to hades", "needs": "hadesOpen"}}},
+ "rooms": {
+  "Entrance to hades": {"lit": true, "thief": false, "exits": {"up": {"to": "Windy room"}, "east": {"to": "Hades", "needs": "exorcised"}, "in": {"to": "Hades", "needs": "exorcised"}}},
+  "Hades": {"lit": true, "thief": false, "exits": {"west": {"to": "Entrance to hades"}, "out": {"to": "Entrance to hades"}, "east": {"to": "Tomb"}}},
+  "Tomb": {"lit": false, "thief": false, "noGrue": true, "exits": {"west": {"to": "Hades"}, "out": {"to": "Hades"}, "north": {"to": "Tomb sub-chamber", "needs": "tombOpen"}, "in": {"to": "Tomb sub-chamber", "needs": "tombOpen"}}},
+  "Tomb sub-chamber": {"lit": false, "thief": false, "noGrue": true, "exits": {"south": {"to": "Tomb"}, "out": {"to": "Tomb"}}},
+  "VICTORY!": {"lit": true, "thief": false, "exits": {}}
+ },
+ "screens": {
+  "Windy room": {
+   "stairs": [
+    "       You are in a very windy passage.  The force of the",
+    "       wind almost knocks you over.  Exits are north, east",
+    "       and west.  A dark, forbidding staircase, which was",
+    "       not here before, leads down."
+   ]
+  },
+  "Entrance to hades": {
+   "default": [
+    "       You are outside a large gate.  Written on it are the",
+    "       words: \"Abandon every hope, all ye who enter here.\"",
+    "       The gate is open.  Through it you can see a",
+    "       wasteland with a pile of mangled bodies in one",
+    "       corner, and hear thousands of voices lamenting some",
+    "       awful fate.  The way east is barred by evil spirits,",
+    "       who jeer at you.  A staircase leads up."
+   ],
+   "free": [
+    "       You are outside a large gate.  Written on it are the",
+    "       words: \"Abandon every hope, all ye who enter here.\"",
+    "       The gate is open.  Through it, to the east, you can",
+    "       see a wasteland with a pile of mangled bodies in one",
+    "       corner, and hear thousands of voices lamenting some",
+    "       awful fate.  A staircase leads up."
+   ]
+  },
+  "Hades": {
+   "default": [
+    "       You have entered the land of the living dead.  It",
+    "       seems to be deserted, but you can hear thousands of",
+    "       lost souls weeping and moaning.  In the corner are",
+    "       stacked the remains of dozens of adventurers who",
+    "       were less lucky than you.  An ornate passage, which",
+    "       looks rather new, leads east.  The gate is to the",
+    "       west."
+   ]
+  },
+  "Tomb": {
+   "default": [
+    "       You are in the tomb of the unknown implementors.  A",
+    "       hollow voice says: \"That's not a bug, it's a",
+    "       feature!\"  In the north wall is a crypt of the",
+    "       finest marble, large enough for four bodies without",
+    "       heads.  The heads are here as well, on poles.  Above",
+    "       the door of the crypt it says: \"Feel free.\"  The",
+    "       door is closed.  There is an exit to the west."
+   ],
+   "open": [
+    "       You are in the tomb of the unknown implementors.  A",
+    "       hollow voice says: \"That's not a bug, it's a",
+    "       feature!\"  In the north wall is a crypt of the",
+    "       finest marble, large enough for four bodies without",
+    "       heads.  The heads are here as well, on poles.  Above",
+    "       the door of the crypt it says: \"Feel free.\"  The",
+    "       door is open.  There is an exit to the west."
+   ]
+  },
+  "Tomb sub-chamber": {
+   "default": [
+    "       You are inside the crypt.  It is empty.  There seems",
+    "       to be some writing on the wall, but it is so faint",
+    "       that your light drowns it.  The only exit is to the",
+    "       south."
+   ]
+  },
+  "VICTORY!": {
+   "default": [
+    "       A figure in a cloak and hood steps out of the dark,",
+    "       and suddenly you are both standing in a room full of",
+    "       treasure.",
+    "",
+    "       \"You have solved all the mysteries of the dungeon,\"",
+    "       he says.  \"It is time for you to take the place you",
+    "       have earned.  I have waited long for someone who can",
+    "       relieve me of my burden.\"",
+    "",
+    "       He taps you on the head with his staff and mumbles a",
+    "       few spells.  You feel yourself growing older and",
+    "       more stooped.  For a moment two identical wizards",
+    "       stare at each other among the treasure.  Then one of",
+    "       them turns to mist, and the last you see of him is",
+    "       his grin.",
+    "",
+    "       You are the new Dungeon Master!"
+   ]
+  }
+ },
+ "rules": [
+  {"in": "Entrance to hades", "do": ["exorcise", "exorcise ?", "exorcise hades"], "if": ["!flag:exorcised"], "then": [["set", "exorcised"], ["say", "There is a clap of thunder, and a voice echoes through", "the cavern: \"Begone, fiends!\"  The spirits sense a", "greater power and flee through the walls."], ["redraw"]]},
+  {"in": "Entrance to hades", "do": ["exorcise", "exorcise ?", "exorcise hades"], "then": [["say", "There are no spirits left to exorcise."]]},
+  {"in": "Entrance to hades", "do": ["east", "in", "hades"], "if": ["!flag:exorcised"], "then": [["say", "The spirits jeer at your attempt to pass."]]},
+  {"in": "Entrance to hades", "do": ["hades"], "then": [["walk", "east"]]},
+  {"in": "Entrance to hades", "do": ["read sign", "read ?", "read gate"], "then": [["say", "It says: \"Abandon every hope, all ye who enter here.\""]]},
+  {"in": "Entrance to hades", "do": ["wave bell"], "if": ["has:bell", "!flag:exorcised"], "then": [["say", "The spirits stop jeering and slowly turn to face you.", "Then they see that you don't know how it goes on, and", "jeer even louder."]]},
+  {"in": "Entrance to hades", "do": ["read bible"], "if": ["has:bible", "!flag:exorcised"], "then": [["say", "The spirits are not familiar with the language", "either."]]},
+  {"in": "Entrance to hades", "do": ["kill ?", "kill ? with sword", "kill ? with knife", "kill ? with rod", "kill ? with wrench", "kill ? with shovel"], "if": ["!flag:exorcised"], "then": [["say", "How can you attack a spirit with material objects?"]]},
+  {"in": "Entrance to hades", "do": ["take bodies", "take remains"], "then": [["say", "They are on the other side of the gate."]]},
+  {"in": "Hades", "do": ["take bodies", "take remains", "move bodies", "move remains"], "then": [["say", "Some force keeps you from taking the bodies."]]},
+  {"in": "Tomb", "do": ["take heads", "take poles", "take head", "take pole", "move heads", "move poles"], "then": [["say", "A voice booms out of the darkness: \"Your disrespect", "has cost you your life!\"  There is one more pole now,", "and your head is on it."], ["die"]]},
+  {"in": "Tomb", "do": ["read door", "read sign", "read ?", "read tomb"], "then": [["say", "\"Here lie the implementors.  The keeper of the dungeon", "put their heads on poles for their amazing lack of", "taste.\""]]},
+  {"in": "Tomb", "do": ["open door", "open ?", "open", "open tomb", "move door"], "if": ["!flag:tombOpen"], "then": [["set", "tombOpen"], ["say", "The door of the crypt squeaks open."], ["redraw"]]},
+  {"in": "Tomb", "do": ["open door", "open ?", "open", "open tomb", "move door"], "then": [["say", "The door is already open."]]},
+  {"in": "Tomb", "do": ["north", "in"], "if": ["!flag:tombOpen"], "then": [["say", "The door of the crypt is closed."]]},
+  {"in": "Tomb sub-chamber", "do": ["read wall", "read ?", "read sign"], "then": [["say", "It is too faint to be read in this light."]]}
+ ],
+ "sentences": {"enter hades": "hades", "go to hades": "hades", "go into hades": "hades", "hades": "hades"}
+}

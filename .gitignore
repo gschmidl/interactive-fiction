@@ -190,6 +190,9 @@ zeno.log
 # ...but NERO0366's data/saves is the game-state files decoded off its disk
 !**/NERO0366*/reconstruction/data/saves/
 !**/NERO0366*/reconstruction/data/saves/**
+# ...and PLATO Adventure's saves/ holds the save just before the ending, which its build reads
+!**/Adventure by Phil Seastrand*/reconstruction/port/saves/
+!**/Adventure by Phil Seastrand*/reconstruction/port/saves/**
 # world files the Data General Quest emulator writes into the folder it was
 # started from when it is not given a save folder with -s, and the folder an
 # old played world was kept in

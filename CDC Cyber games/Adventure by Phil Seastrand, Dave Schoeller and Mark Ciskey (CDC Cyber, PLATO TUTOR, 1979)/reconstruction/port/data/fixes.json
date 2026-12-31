@@ -1,0 +1,20 @@
+{
+ "_about": "Outright errors in the original, repaired unless the game is started with fixes off (browser: ?original). Typos in the text are kept either way. The last one, saving, is repaired in both versions.",
+ "fixes": [
+  {"id": "lampOff", "original": "Turning the lamp or candle off prints 'is now !'.", "fixed": "'is now off!'", "certainty": "estimated"},
+  {"id": "throwName", "original": "A thrown object's name is missing: ' hits the fall and falls to the floor.'", "fixed": "'The X hits the fall and falls to the floor.'", "certainty": "guessed"},
+  {"id": "tieLeak", "original": "Tying anything but the rope at Above dome prints a line of the program: 'do      smlist(tn1)'.", "fixed": "'You can't tie a X'", "certainty": "estimated"},
+  {"id": "openAnything", "original": "Opening or closing any carried object opens or closes the text book, wherever that is.", "fixed": "Only the book opens.", "certainty": "estimated"},
+  {"id": "lookIn", "original": "'look in X' prints the crystal sphere's message whatever X is.", "fixed": "Only the sphere answers.", "certainty": "estimated"},
+  {"id": "boltNoWrench", "original": "'turn bolt with wrench' works without the wrench.", "fixed": "The wrench is needed.", "certainty": "estimated"},
+  {"id": "readAnything", "original": "In the maze with the faint map, reading any carried thing reads the map.", "fixed": "Only 'read map' does.", "certainty": "estimated"},
+  {"id": "doorWrap", "original": "The box room's extra sentence is broken in mid-word: 'opening l / eading south'.", "fixed": "Wrapped between words.", "certainty": "estimated"},
+  {"id": "bootsGarble", "original": "'You do  DONT a need to wear the boots.'", "fixed": "'You don't need to wear the boots.'", "certainty": "guessed"},
+  {"id": "distantTroll", "original": "'kill troll with knife' kills the troll from any room, for the full points.", "fixed": "'There is no troll here!' unless he is.", "certainty": "estimated"},
+  {"id": "goDirection", "original": "'go west' written out skips the checks of plain 'west': across the icy river without boots, through the tight squeeze with a full load, into the flooded room.", "fixed": "'go west' is 'west'.", "certainty": "estimated"},
+  {"id": "ropeLoose", "original": "Right after 'untie rope' the way down from Above dome is still open, so the rope comes along.", "fixed": "The way closes with the knot.", "certainty": "estimated"},
+  {"id": "smallI", "original": "'I see the light' is not understood with a small i.", "fixed": "It is.", "certainty": "estimated"},
+  {"id": "detectCrash", "original": "'detect' at Broken timbers crashes the lesson.", "fixed": "An ordinary refusal.", "certainty": "estimated"},
+  {"id": "save", "original": "Saving a character is broken and crashes the lesson.", "fixed": "'save' and 'restore' keep one game in the browser, with ?original too.", "certainty": "observed"}
+ ]
+}

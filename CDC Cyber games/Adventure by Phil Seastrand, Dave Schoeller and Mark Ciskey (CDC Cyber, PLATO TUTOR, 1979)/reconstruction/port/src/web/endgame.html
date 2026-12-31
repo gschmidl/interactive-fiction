@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adventure - a save just before the endgame</title>
+<style>
+  body { margin: 0 auto; max-width: 60ch; padding: 48px 16px; background: #111; color: #ccc; font: 16px/1.5 system-ui, sans-serif; }
+  h1 { font-size: 22px; color: #eee; }
+  button { background: #222; color: #ddd; border: 1px solid #666; border-radius: 4px; padding: 8px 14px; font: inherit; cursor: pointer; }
+  a { color: #ccc; }
+  #taken { color: #ffce6b; }
+</style>
+</head>
+<body>
+<h1>A save just before the endgame</h1>
+<p>You stand in the Egyptian tomb after 931 turns, with 831 points, a burning lamp and the bell. All 142 rooms are explored, the other 41 objects are in the trophy case, and the Windy room is to the east.</p>
+<p id="taken" hidden></p>
+<p><button id="use">Put it in my save slot and play</button></p>
+<p>On the title page, press SHIFT-HELP (Shift+F6) to restore it. <a href="index.html">Back to the game without changing anything</a></p>
+<script>
+  const save = /*SAVE*/ null;
+  const taken = document.getElementById("taken");
+  try {
+    const mine = JSON.parse(localStorage.getItem("platoAdventure.savedGame") ?? "null");
+    if (mine) {
+      taken.textContent = `There is only one slot, and your own saved game (${mine.state.room}, turn ${mine.state.turns}) is in it. The button replaces it for good.`;
+      taken.hidden = false;
+      document.getElementById("use").textContent = "Replace my saved game and play";
+    }
+  } catch { /* nothing readable there */ }
+  document.getElementById("use").addEventListener("click", () => {
+    try {
+      localStorage.setItem("platoAdventure.savedGame", JSON.stringify(save));
+      sessionStorage.removeItem("platoAdventure.runningGame"); // start on the title page, not in the game left in this tab
+      location.href = "index.html";
+    } catch {
+      taken.textContent = "This browser does not let the page save anything.";
+      taken.hidden = false;
+    }
+  });
+</script>
+</body>
+</html>

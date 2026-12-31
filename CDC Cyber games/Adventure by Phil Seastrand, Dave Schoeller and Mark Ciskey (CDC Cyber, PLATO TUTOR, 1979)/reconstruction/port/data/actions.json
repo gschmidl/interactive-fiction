@@ -1,0 +1,138 @@
+{
+ "_about": "Puzzle and scenery rules. The first rule that matches wins. in: room(s), omitted = anywhere. do: canonical command(s) 'verb noun [prep noun]'. if: conditions flag:X, !flag:X, has:OBJ, !has:OBJ, here:OBJ, case:OBJ. then: [say, lines...], [reply, key, name?], [set, flag], [clear, flag], [move, object, place], [go, room], [die], [free] (no turn), [redraw], [page, name].",
+ "rules": [
+  {"in": "Small building", "do": ["move rug"], "if": ["!flag:rugMoved"], "then": [["set", "rugMoved"], ["say", "With a great effort, you move the rug into the", "corner of the room.  You now see a trap door that", "was hidden by the rug."]]},
+  {"in": "Small building", "do": ["open trapdoor", "open door", "move door"], "if": ["flag:rugMoved", "!flag:trapOpen"], "then": [["set", "trapOpen"], ["say", "The trap door is open!"]]},
+  {"in": "Small building", "do": ["open trapdoor", "move door"], "if": ["flag:trapOpen"], "then": [["say", "The trap door is already open!"]]},
+  {"in": "Small building", "do": ["close trapdoor"], "if": ["flag:trapOpen"], "then": [["clear", "trapOpen"], ["say", "The trap door is closed."]]},
+  {"in": "Small building", "do": ["close trapdoor"], "if": ["flag:rugMoved"], "then": [["say", "It's already closed."]]},
+  {"in": "Small building", "do": ["close door"], "then": [["say", "What door?"]]},
+  {"in": "Cellar", "do": "jump", "then": [["reply", "cantReach"]]},
+
+  {"in": "Fork in road", "do": "read sign", "then": [["say", "The sign says: 'This space intentionally left blank'"]]},
+  {"in": "Orchard", "do": "take fruit", "then": [["say", "Well, what do you want to do with it?"]]},
+  {"in": "Orchard", "do": "eat fruit", "then": [["say", "The fruit tastes bland and nothing appears to have", "happened to you."]]},
+  {"in": "Desert", "do": "take bones", "then": [["say", "The bones seem to be cemented into the sand!"]]},
+  {"in": "Desert", "do": "eat cactus", "then": [["say", "Congratulations!  You have succeeded in cutting your", "mouth on the sharp spines on the cactus."], ["hurt", "10"]]},
+
+  {"in": "Stream grate", "do": ["unlock grate with keys", "unlock grate", "open grate with keys"], "if": ["flag:grateUnlocked"], "then": [["say", "The grate is already open."]]},
+  {"in": "Stream grate", "do": ["unlock grate with keys", "unlock grate"], "if": ["has:skeleton keys"], "then": [["set", "grateUnlocked"], ["say", "The grate is unlocked and open."]]},
+  {"in": "Stream grate", "do": ["unlock grate with keys", "unlock grate"], "then": [["reply", "notCarried", "skeleton keys"]]},
+
+  {"in": "Low window", "do": ["rub mirror", "wave", "jump", "look", "listen", "plover", "ring bell"], "then": [["say", "The shadowy figure across the pit mimics everything", "you do."]]},
+  {"in": "Debris room", "do": ["read note", "read wall"], "then": [["say", "The note says: \"magic word xyzzy\""]]},
+
+  {"in": "Dam", "do": ["turn bolt with wrench"], "if": ["has:wrench", "flag:redPushed", "flag:blueOk", "!flag:boltTurned"], "then": [["set", "boltTurned"], ["set", "drained"], ["say", "The bolt turns slowly under your weight.  From below", "you hear the sounds of rushing water."]]},
+  {"in": "Dam", "do": ["turn bolt with wrench"], "if": ["has:wrench"], "then": [["say", "A good attempt, but the bolt won't budge."]]},
+  {"in": "Dam", "do": "turn bolt", "then": [["say", "You can't seem to turn the bolt with your hands."]]},
+
+  {"in": "Temple", "do": ["read wall"], "then": [["say", "The scratches are hard to read, but they seem to", "say: \"I see the light\""]]},
+  {"in": "Aura room", "do": "seelight", "then": [["heal"], ["say", "It's about time!    And you have healed yourself!"]]},
+  {"do": "seelight", "then": [["say", "Good for you!"]]},
+
+  {"in": "Altar", "do": "pray", "if": ["!flag:prayed"], "then": [["set", "prayed"], ["say", "The moment you say \"amen\", the singing stops."]]},
+  {"in": "Altar", "do": ["read ancientbook"], "if": ["flag:prayed"], "then": [["say", "The book says: The unknown implementors are godlike."]]},
+  {"in": "Altar", "do": ["read ancientbook"], "then": [["say", "The can't get near the book because of the singing."]]},
+  {"in": "Altar", "do": ["take ancientbook"], "if": ["!flag:prayed"], "then": [["say", "You can't get near the book because of the singing."]]},
+  {"in": "Altar", "do": ["take ancientbook"], "then": [["say", "The book is fastened to the altar.  It won't budge."]]},
+  {"in": "Altar", "do": "pray", "then": [["say", "Nothing happens."]]},
+
+  {"in": "Paper room", "do": ["read paper", "read sign"], "then": [["say", "The sign says: BEWARE - if yo ucontinue, you will be", "cursed!!"]]},
+  {"in": "Out room", "do": "read sign", "then": [["say", "The sign says: EMERGENCY EXIT ONLY"]]},
+  {"in": "Out room", "do": "open door", "then": [["say", "The door won't open."]]},
+  {"in": "Out room", "do": "north", "then": [["say", "This isn't an emergency!"]]},
+  {"in": "Dark-room", "do": "read sign", "then": [["say", "The sign says: When you are in a bind, say \"woof\""]]},
+  {"in": "Corridor room 0", "do": "read sign", "then": [["say", "The sign says: When life is going up and down, say:", "'Why me lord?'"]]},
+
+  {"in": "Different mazes", "do": "read map", "if": ["has:faint map"], "then": [["mapsays"]]},
+  {"do": "read map", "if": ["has:faint map"], "then": [["say", "The map has seemingly meaningless lines drawn on it."]]},
+  {"do": "read matches", "if": ["has:matches"], "then": [["say", "There is nothing written on the match cover."]]},
+  {"in": "East-west passage", "do": "crawlhole", "then": [["go", "Chasm"]]},
+  {"in": "Spiral room", "do": "slidepole", "then": [["go", "Fire station"]]},
+
+  {"in": "Dingy box room", "do": ["read screen", "read box"], "then": [["say", "The screen says \"Press NEXT to begin\""]]},
+  {"in": "Dingy box room", "do": ["move next"], "if": ["!flag:boxDoor"], "then": [["set", "boxDoor"], ["say", "A door opens leading to the south."], ["redraw"]]},
+  {"in": "Dingy box room", "do": ["move next"], "then": [["say", "Nothing happens."]]},
+  {"in": "Dingy box room", "do": ["enterElevator", "in"], "then": [["fumes"]]},
+
+  {"in": "East end rainbow", "do": ["spray atomizer"], "if": ["has:atomizer", "!flag:rainbowSolid"], "then": [["set", "rainbowSolid"], ["set", "rainbow"], ["stamp", "rainbowSolid"], ["say", "As you watch the rainbow, it takes on a solid form."]]},
+  {"in": "East end rainbow", "do": ["climb rainbow", "walk rainbow", "cross rainbow"], "if": ["flag:rainbowSolid"], "then": [["walk", "up"]]},
+  {"in": "East end rainbow", "do": ["climb rainbow", "walk rainbow", "cross rainbow"], "then": [["say", "You can't climb the rainbow!"]]},
+  {"in": "East end rainbow", "do": ["spray *", "spray gas lamp"], "then": [["say", "Nothing happens."]]},
+  {"in": "Oasis", "do": "rest", "then": [["set", "rested"], ["page", "sleep"]]},
+
+  {"in": "Maintenance room", "do": ["move redbutton", "move bluebutton", "move yellowbutton", "move brownbutton"], "then": [["dam"]]},
+  {"in": "Maintenance room", "do": "move button", "then": [["say", "Which one?"]]},
+
+  {"in": "West pit", "do": ["fill cup with oil", "dip cup in oil"], "if": ["has:tin cup"], "then": [["set", "cupOiled"], ["again", "oilFill"], ["clear", "hinges"], ["clear", "steelOpen"], ["say", "The cup is now full of oil."]]},
+  {"in": "West pit", "do": ["fill * with oil", "dip * in oil", "fill gas lamp with oil", "dip gas lamp in oil"], "then": [["covered"]]},
+  {"in": "Large steel door", "do": "oil hinges", "if": ["has:tin cup", "flag:cupOiled", "!flag:hinges"], "then": [["set", "hinges"], ["say", "The oil seems to be loosening up the hinges."]]},
+  {"in": "Large steel door", "do": "oil hinges", "if": ["!flag:hinges"], "then": [["say", "And with what are you going to oil the hinges?"]]},
+  {"in": "Large steel door", "do": "open door", "if": ["flag:steelOpen"], "then": [["say", "The door is already open."]]},
+  {"in": "Large steel door", "do": "open door", "if": ["flag:hinges"], "then": [["set", "steelOpen"], ["say", "The door easily swings open."], ["redraw"]]},
+  {"in": "Large steel door", "do": "open door", "then": [["say", "The hinges are rusted solid."]]},
+
+  {"in": "Circular chamber", "do": ["move slab"], "then": [["say", "The slab is far to heavy to be moved.  Who do you", "think you are anyway?  Superman?"]]},
+  {"in": "Pedestal room", "do": "move pedestal", "then": [["set", "pedestalPushed"], ["set", "pedestal"], ["say", "The pedestal seems to effortlessly glide over the", "surface of the floor revealing a small hole."]]},
+
+  {"in": "Above dome", "do": ["tie rope to railing", "tie rope"], "if": ["has:coil or rope"], "then": [["set", "ropeTied"], ["move", "coil or rope", "tied"], ["say", "The rope is now firmly tied to the railing and", "drops to within 10 feet of the floor below."], ["redraw"]]},
+  {"in": "Above dome", "do": ["untie rope"], "if": ["flag:ropeTied"], "then": [["clear", "ropeTied"], ["move", "coil or rope", "inventory"], ["say", "The rope is untied."], ["loosen"]]},
+  {"in": "Above dome", "do": ["untie rope"], "then": [["say", "The rope isn't tied to anything!"]]},
+
+  {"in": "East bank fissure", "do": "wave rod", "if": ["has:rusty rod", "!flag:bridge"], "then": [["set", "bridge"], ["say", "A crystal bridge forms spanning the fissure!"], ["redraw"]]},
+
+  {"in": "Two pit room east", "do": "jump", "then": [["die", "fall"]]},
+  {"in": ["Dam", "Deep canyon", "Mountain", "Two pit room west", "Chasm", "Outer edge cavern", "Above dome", "Breath-taking view", "Brink of pit", "East bank fissure", "West bank fissure"], "do": "jump", "then": [["die", "fall"]]},
+  {"in": "Magnificant cavern", "do": "jump", "then": [["die", "gee"]]},
+  {"in": "Magnificant cavern", "do": ["follow stream"], "then": [["page", "whirlpool"]]},
+  {"in": "Magnificant cavern", "do": "down", "then": [["whirlpool"]]},
+  {"in": "Foggy mist", "do": "swim", "then": [["say", "The current is far to strong for you.  You are being", "carried by it farther down stream.", "Press NEXT"], ["page", "swept"]]},
+  {"in": "Outside building", "do": "follow stream", "then": [["go", "Wide stream"]]},
+  {"in": ["Narrows", "Wide stream", "Stream divide"], "do": "follow stream", "then": [["reply", "whichDirection"]]},
+  {"in": "Fork in road", "do": "follow road", "then": [["reply", "whichDirection"]]},
+
+  {"in": "East pit", "do": ["water plant", "water plant with bottle of water"], "if": ["has:bottle of water", "!flag:watered"], "then": [["set", "watered"], ["say", "The plant spurts into furious growth for a fiew", "seconds to a height of six feet."]]},
+  {"in": "East pit", "do": ["water plant", "water plant with bottle of water"], "if": ["has:bottle of water", "!flag:plantGrown", "!flag:overwatered"], "then": [["set", "plantGrown"], ["say", "The plant grows explosively, almost filling the", "bottom of the pit.  It just barely reaches the edge", "of the pit."]]},
+  {"in": "East pit", "do": ["water plant", "water plant with bottle of water"], "if": ["has:bottle of water", "flag:plantGrown"], "then": [["lose", "plantGrown"], ["set", "overwatered"], ["say", "You have over watered the plant!  It's shriveling", "up, it's, it's,... *sigh*"]]},
+  {"in": "East pit", "do": ["water plant", "water plant with bottle of water"], "if": ["has:bottle of water", "flag:plantAngry"], "then": [["set", "plantDrowned"], ["say", "Don't you think you've done enough damage?"]]},
+  {"in": "East pit", "do": ["water plant", "water plant with bottle of water"], "if": ["has:bottle of water", "flag:overwatered"], "then": [["set", "plantAngry"], ["say", "Don't you think you've done enough damage?"]]},
+  {"in": "East pit", "do": "water plant", "if": ["!has:bottle of water"], "then": [["say", "Put you don't have any water!"]]},
+  {"in": "East pit", "do": "take plant", "then": [["say", "The plant is firmly attached to the ground.  Nothing", "will move it -- it must have deep roots."]]},
+  {"in": "East pit", "do": "climb plant", "if": ["!flag:plantGrown"], "then": [["say", "The plant isn't tall enough."]]},
+  {"in": "East pit", "do": "climb plant", "then": [["go", "Two pit room east"]]},
+
+  {"in": "Alcove", "do": "woof", "then": [["woof", "Eerie light room"]]},
+  {"in": "Eerie light room", "do": "woof", "then": [["woof", "Alcove"]]},
+
+  {"in": "\"L\" shaped room", "do": ["dig with shovel", "dig"], "if": ["has:shovel", "!flag:dug"], "then": [["set", "dug"], ["say", "As soon as you start digging, the wall caves in", "exposing a low sloping passage to the east."]]},
+  {"in": "\"L\" shaped room", "do": "dig", "then": [["reply", "digWhat"]]},
+
+  {"in": "Computer room", "do": ["put card in slot"], "if": ["has:computer card"], "then": [["set", "cardIn"], ["move", "computer card", "gone"], ["say", "The card disappears into the slot."]]},
+  {"in": "Computer room", "do": "put * in slot", "then": []},
+  {"in": "Computer room", "do": "read screen", "if": ["flag:cardIn"], "then": [["say", "The screen says: Every adventurer should have boots."]]},
+  {"in": "Computer room", "do": "read screen", "then": [["say", "The screen is blank."]]},
+
+  {"in": "Fire station", "do": "open manhole", "if": ["!flag:manholeOpen"], "then": [["set", "manholeOpen"], ["say", "The manhole is now open."], ["redraw"]]},
+  {"in": "Manhole", "do": "open manhole", "if": ["!flag:manholeOpen"], "then": [["say", "You can't seem to open the manhole."]]},
+  {"in": ["Under drain", "Library"], "do": "open drain", "if": ["!flag:drainOpen"], "then": [["set", "drainOpen"], ["say", "The drain is now open."], ["redraw"]]},
+  {"in": ["Under drain", "Library"], "do": "open drain", "then": [["say", "It is already open."]]},
+
+  {"in": "Curtain of light", "do": "curtain", "then": [["set", "curtain"], ["go", "Featureless room"]]},
+
+  {"in": "Corridor room 7", "do": ["connect cable", "tie cable"], "if": ["!flag:cable"], "then": [["set", "cable"], ["say", "Zap!  As soon as you do this the lights come on."]]},
+  {"in": "Corridor room 2", "do": "move button", "if": ["flag:cable"], "then": [["set", "elevatorOpened"], ["say", "There is a low hum for a second, and then the door", "slides open to reveal a small chamber about 8 feet", "by 8 feet."]]},
+  {"in": "Corridor room 2", "do": "move button", "then": [["say", "Click."]]},
+  {"in": "Elevator", "do": "why", "if": ["!flag:stoppedNow"], "then": [["set", "stoppedNow"], ["set", "elevatorStopped"], ["say", "The elevator stops and the door opens.  You can now", "exit.  (And I would do it in a hurry if I were you!)"]]},
+  {"in": "Elevator", "do": "out", "if": ["flag:stoppedNow"], "then": [["clear", "stoppedNow"], ["go", "Curtain of light"]]},
+  {"in": "Elevator", "do": "out", "then": [["say", "You can't exit from a moving elevator"]]},
+
+  {"in": "Train", "do": "move stopbutton", "then": [["set", "trainStopped"], ["say", "The room stops moving immediately."]]},
+  {"in": "Train", "do": "move gobutton", "if": ["flag:trainStopped"], "then": [["clear", "trainStopped"], ["say", "THe room jumps forward."]]},
+  {"in": "Train", "do": "move gobutton", "then": [["say", "Pushing the \"GO\" button does nothing."]]},
+  {"in": "Train", "do": "open door", "if": ["flag:trainStopped"], "then": [["say", "The door is already open (it's automatic)."]]},
+  {"in": "Train", "do": "open door", "then": [["say", "The door won't open while the train is moving."]]},
+  {"in": "Train", "do": ["out", "south"], "if": ["flag:trainStopped"], "then": [["clear", "trainStopped"], ["leavetrain"]]},
+  {"in": "Train", "do": "out", "then": [["say", "From a moving subway?"]]},
+  {"in": "Platform", "do": ["east", "west"], "then": [["reply", "goDownFirst"]]}
+ ]
+}

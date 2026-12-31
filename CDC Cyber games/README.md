@@ -1,6 +1,7 @@
 # CDC Cyber games
 
 - [Adventure by Eric Pepke (CDC Cyber, PLATO TUTOR, 1980)](Adventure%20by%20Eric%20Pepke%20%28CDC%20Cyber%2C%20PLATO%20TUTOR%2C%201980%29/) - *Ninnies and Cretins*, a 48-room adventure with a sentence parser from Florida State's PLATO system.
+- [Adventure by Phil Seastrand, Dave Schoeller and Mark Ciskey (CDC Cyber, PLATO TUTOR, 1979)](Adventure%20by%20Phil%20Seastrand%2C%20Dave%20Schoeller%20and%20Mark%20Ciskey%20%28CDC%20Cyber%2C%20PLATO%20TUTOR%2C%201979%29/) - Zork carried over to PLATO, its source lost: 142 rooms rebuilt from play logs, to play in the browser.
 - [Avatar by Bruce Maggs, Andrew Shapira and David Sides (CDC Cyber CYBIS, PLATO TUTOR, 1979-1994)](Avatar%20by%20Bruce%20Maggs%2C%20Andrew%20Shapira%20and%20David%20Sides%20%28CDC%20Cyber%20CYBIS%2C%20PLATO%20TUTOR%2C%201979-1994%29/) - The largest of the PLATO dungeon games: a city of shops and guilds above fifteen dungeon levels.
 - [Hobbits by Michael Jackson (CDC Cyber, PLATO TUTOR, 1980)](Hobbits%20by%20Michael%20Jackson%20%28CDC%20Cyber%2C%20PLATO%20TUTOR%2C%201980%29/) - Class work whose riddle game has Gollum ask Bilbo five of Tolkien's riddles from *The Hobbit*.
 - [Middle-earth by Thomas A. Wooded (CDC Cyber, PLATO TUTOR, 1980, unfinished)](Middle-earth%20by%20Thomas%20A.%20Wooded%20%28CDC%20Cyber%2C%20PLATO%20TUTOR%2C%201980%2C%20unfinished%29/) - The start of a Tolkien travel-and-adventure game, with the arcade game *Space Invasion* beside it.

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adventure (PLATO, 1979) - a reconstruction</title>
+<style>
+  body { margin: 0; background: #111; color: #bbb; font: 14px system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 12px; }
+  canvas { width: min(96vw, 1024px, 100vh - 150px); min-width: 320px; aspect-ratio: 1; background: #000; border: 1px solid #333; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+  button, input { background: #222; color: #ddd; border: 1px solid #444; border-radius: 4px; padding: 6px 10px; font: inherit; }
+  button:disabled { opacity: 0.35; }
+  #line { display: none; width: min(90vw, 320px); }
+  @media (pointer: coarse) { #line { display: block; } } /* phones and tablets: a finger is the main pointer */
+  #text { position: absolute; left: -10000px; white-space: pre; }
+  #warning { color: #ffce6b; border: 1px solid #7a5c1e; border-radius: 4px; padding: 6px 12px; }
+  #warning a { color: inherit; }
+  .warned canvas { width: min(96vw, 1024px, 100vh - 230px); }
+  p { margin: 0; max-width: 70ch; text-align: center; }
+</style>
+</head>
+<body>
+<p id="warning" role="note" hidden><strong>This version can't be won.</strong> It is the 1979 game as far as it is known, and nobody is known to have found its ending: there is no way to Hades, the Tomb or VICTORY!, only points to collect. <a href="index.html">Play the version with an ending</a>, which is patterned after Zork.</p>
+<canvas id="screen" width="1024" height="1024" aria-label="PLATO screen"></canvas>
+<div id="text" aria-live="polite"></div>
+<nav>
+  <button data-key="NEXT">NEXT (Enter)</button>
+  <button data-key="SHIFT-NEXT">SHIFT-NEXT</button>
+  <button data-key="BACK">BACK (Esc)</button>
+  <button data-key="DATA">DATA: carried (F3)</button>
+  <button data-key="LAB">LAB: health (F2)</button>
+  <button data-key="SHIFT-LAB">SHIFT-LAB: trophy case</button>
+  <button data-key="HELP">HELP (F6)</button>
+  <button data-key="SHIFT-HELP">SHIFT-HELP: restore, quit</button>
+</nav>
+<input id="line" placeholder="&gt;" aria-label="Type a command" autocomplete="off" autocapitalize="off" spellcheck="false">
+<p id="about" hidden>Adventure, PLATO lesson by Phil Seastrand, Dave Schoeller and Mark Ciskey (1979). The original source is lost; this reconstruction is based on play logs of the version retyped by Phil Seastrand. Add <code>?original</code> to the address to keep the original's bugs and to leave out the ending, which was added for this reconstruction; the original ending appears unreachable.</p>
+<script src="dist/adventure.js"></script>
+</body>
+</html>
